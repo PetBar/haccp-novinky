@@ -1,7 +1,107 @@
 {
  "verze": 1,
- "aktualizovano": "2026-11-27T07:01:28+01:00",
+ "aktualizovano": "2026-11-30T07:12:07+01:00",
  "zpravy": [
+  {
+   "id": "2026-11-30-pultovy-prodej-odchylka-5-procent",
+   "datum": "2026-11-29",
+   "zdroj": "Svět potravin",
+   "stitek": "Z praxe",
+   "titulek": "Pultový prodej: navážit víc bez souhlasu zákazníka nelze, u „asi 10 deka“ platí odchylka 5 %",
+   "kratky": "U pultu jen se souhlasem: odchylka 5 %",
+   "rada": "Obsluha u pultu by se měla doptat, zda větší porce nevadí, a mít ověřenou váhu s displejem viditelným pro zákazníka, aby se vyhnula sporům a podnětům k ČOI.",
+   "url": "https://svet-potravin.cz/vyssi-gramaz-uzenin-a-syru-pri-pultovem-prodeji-vyvolava-mezi-zakazniky-spory-kolik-muze-obsluha-navazit-navic-a-kdy-uz-nemusite-souhlasit/"
+  },
+  {
+   "id": "2026-11-30-zaloha-cukrovi-storno",
+   "datum": "2026-11-28",
+   "zdroj": "Svět potravin",
+   "stitek": "Z praxe",
+   "titulek": "Zrušená objednávka cukroví: záloha automaticky nepropadá, rozhodují předem dané podmínky",
+   "kratky": "Storno cukroví: záloha automaticky nepropadá",
+   "rada": "Cukrárny a pekárny mají mít storno podmínky a termíny písemně v objednávce ještě před přijetím zálohy, jinak spor u ČOI nejspíš prohrají.",
+   "url": "https://svet-potravin.cz/zrusili-jste-objednavku-vanocniho-cukrovi-zaplacena-zaloha-nemusi-propadnout-rozhoduje-zdanlivy-detail/"
+  },
+  {
+   "id": "2026-11-30-cukrovi-zdrazeni-neregistrovana-vyroba",
+   "datum": "2026-11-28",
+   "zdroj": "Potravinářská komora/ ČTK",
+   "stitek": "Z praxe",
+   "titulek": "Cukroví zdraží až o desetinu, velkou část trhu může tvořit neregistrovaná domácí výroba",
+   "kratky": "Cukroví dražší, část trhu je bez registrace",
+   "rada": "Kdo cukroví prodává, musí mít živnost, oznámit činnost dozoru a uplatňovat HACCP včetně alergenů a chlazení krémových druhů; neregistrovaná výroba je pro prodejce i kupující riziko.",
+   "url": "https://www.foodnet.cz/en/aktuality/12110-za-cukrovi-letos-lide-zaplati-az-o-desetinu-vic-zdrazuji-suroviny-i-mzdy"
+  },
+  {
+   "id": "2026-11-30-praha-6-lipovy-med-jiny-puvod",
+   "datum": "2026-11-27",
+   "zdroj": "SZPI",
+   "stitek": "Zajímavost",
+   "titulek": "Jesenický lipový med z prodejny v Praze 6 nebyl podle inspekce lipový",
+   "kratky": "Praha 6: „lipový“ med měl jiný botanický původ",
+   "rada": "Když v nabídce uvádíte druhový nebo regionální med, mějte od dodavatele doklad o původu; za nepravdivé označení odpovídá i ten, kdo prodává.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202426"
+  },
+  {
+   "id": "2026-11-30-nemecko-berschneider-husi-kachni-prsa-salmonela-listerie",
+   "datum": "2026-11-27",
+   "zdroj": "inFranken.de",
+   "stitek": "Varování",
+   "titulek": "Německo: Lidl, Penny a další stahují uzená husí a kachní prsa kvůli salmonele a listeriím",
+   "kratky": "Německo: husí a kachní prsa stažena kvůli listeriím",
+   "rada": "Uzená a syrově zrající masa jsou ready-to-eat potraviny, ve kterých listerie roste i v lednici. Kdo nakupuje sváteční lahůdky ve velkoobchodě nebo v Německu, má si podle dodacích listů ověřit šarže a identifikační značku DE EV 1279 EU a mít dohledatelnost jako CCP příjmu surovin.",
+   "url": "https://www.infranken.de/ratgeber/verbraucher/rueckruf-gefluegelprodukte-salmonellen-listerien-berschneider-lidl-penny-norma-warnmeldung-tmr-1-art-6414227"
+  },
+  {
+   "id": "2026-11-30-kaufland-plzen-kureci-stehna-salmonella-infantis",
+   "datum": "2026-11-27",
+   "zdroj": "SZPI",
+   "stitek": "Varování",
+   "titulek": "Kaufland Plzeň: rumunská kuřecí stehna Avicarvil se Salmonella Infantis",
+   "kratky": "Kaufland Plzeň: salmonela v rumunských kuřecích stehnech",
+   "rada": "Syrovou drůbež skladujte a zpracovávejte odděleně od hotových jídel, tepelně opracujte na nejméně 70 °C po 2 minuty a po práci s ní dezinfikujte prkénka i ruce.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202381"
+  },
+  {
+   "id": "2026-11-30-kaufland-medas-medy-cizi-amylaza",
+   "datum": "2026-11-27",
+   "zdroj": "SZPI",
+   "stitek": "Varování",
+   "titulek": "Další dva medy z Kauflandu nebyly med: Zlatý úl 1 200 g a Květový lesní 900 g od Medasu",
+   "kratky": "Kaufland: další dva medy Medas nebyly med",
+   "rada": "U medu a dalších často falšovaných surovin chtějte od dodavatele rozbory a ověřeného původce, jinak riskujete klamání zákazníka i vlastní pokutu.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202421"
+  },
+  {
+   "id": "2026-11-30-kaufland-blansko-parky-k-jarmark-tuk",
+   "datum": "2026-11-27",
+   "zdroj": "SZPI",
+   "stitek": "Zajímavost",
+   "titulek": "Vídeňské párky K-Jarmark z Kauflandu měly víc tuku, než uváděl obal",
+   "kratky": "Párky K-Jarmark: víc tuku, než slibuje etiketa",
+   "rada": "U masných výrobků porovnávejte specifikaci dodavatele se skutečností a u levných šarží si vyžádejte protokol o rozboru, zvlášť když deklarujete výživové údaje.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202409"
+  },
+  {
+   "id": "2026-11-30-ceska-trebova-bufet-mysi-trus",
+   "datum": "2026-11-27",
+   "zdroj": "SZPI",
+   "stitek": "Z praxe",
+   "titulek": "Bufet v České Třebové zavřela inspekce kvůli myšímu trusu a díře ve zdi",
+   "kratky": "Česká Třebová: bufet zavřen kvůli myšímu trusu",
+   "rada": "Ochrana proti škůdcům je předpokladový program HACCP: utěsněné otvory hlavně ve starých budovách, pravidelná deratizace se záznamy a denní kontrola skladů a zákoutí.",
+   "url": "https://www.potravinynapranyri.cz/WDetail.aspx?id=81756"
+  },
+  {
+   "id": "2026-11-30-brno-celnici-likvidace-9000-litru-alkoholu",
+   "datum": "2026-11-27",
+   "zdroj": "Celní správa",
+   "stitek": "Zajímavost",
+   "titulek": "Jihomoravští celníci zlikvidovali téměř 9 000 litrů alkoholu neznámého původu",
+   "kratky": "Celníci v Brně vylili 9 000 litrů nelegálního alkoholu",
+   "rada": "Nakupujte alkohol jen od ověřených dodavatelů s doklady o zdanění a kontrolními páskami; nelegální lihoviny při kontrole celníci zabaví a hrozí pokuta.",
+   "url": "https://celnisprava.gov.cz/cz/celni-urad-pro-jihomoravsky-kraj/tiskove-zpravy/2026/Stranky/Neupotřebitelné-zboží-celníci-likvidují.aspx"
+  },
   {
    "id": "2026-11-27-platformova-prace-treti-cteni",
    "datum": "2026-11-26",
@@ -43,6 +143,26 @@
    "url": "https://mze.gov.cz/public/portal/mze/tiskovy-servis/tiskove-zpravy/ministr-zemedelstvi-chce-dostat-ceske-potraviny-do-skolnich-jidelen-resit-jen-vyzivove-normy-nestaci-dulezity-je-i-puvod-surovin-a-take-jejich-kvalita"
   },
   {
+   "id": "2026-11-26-vsetin-zmrzlinarna-arasidy-pistacie",
+   "datum": "2026-11-25",
+   "zdroj": "SZPI – Potraviny na pranýři",
+   "stitek": "Z praxe",
+   "titulek": "Zmrzlinárna ve Vsetíně: v pistáciové zmrzlině arašídy, v sorbetu pistácie",
+   "kratky": "Vsetín: arašídy v pistáciové zmrzlině",
+   "rada": "Ochucovací pasty mohou obsahovat levnější ořechy a sdílené nádobí přenáší alergeny – ověřte složení past a oddělte náčiní.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202394"
+  },
+  {
+   "id": "2026-11-26-praha-6-kebab-neuvedena-soja",
+   "datum": "2026-11-25",
+   "zdroj": "SZPI – Potraviny na pranýři",
+   "stitek": "Z praxe",
+   "titulek": "Rychlé občerstvení v Praze 6: kebab obsahoval sóju neuvedenou mezi alergeny",
+   "kratky": "Praha 6: v kebabu neuvedená sója",
+   "rada": "U hotových kebabových a masných směsí čtěte složení od dodavatele a alergeny z něj přeneste do nabídky.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202413"
+  },
+  {
    "id": "2026-11-26-praha-4-lici-sest-pesticidu",
    "datum": "2026-11-25",
    "zdroj": "SZPI – Potraviny na pranýři",
@@ -51,16 +171,6 @@
    "kratky": "Liči z Prahy 4: šest pesticidů nad limit",
    "rada": "Exotické ovoce na dezerty a bowly kupujte od dodavatelů, kteří doloží původ a kontrolu reziduí.",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202216"
-  },
-  {
-   "id": "2026-11-26-mzd-zverejnilo-pravidla-skolni-jidelny-zakazy",
-   "datum": "2026-11-25",
-   "zdroj": "ČTK / České noviny",
-   "stitek": "Legislativa",
-   "titulek": "Školní jídelny: zákaz instantních polévek, palmového tuku a sladidel od září 2027",
-   "kratky": "Jídelny bez instantních polévek a palmového tuku od září 2027",
-   "rada": "Začněte uchovávat jídelníčky a nákupní doklady aspoň rok a včas si v HACCP a u dodavatelů připravte náhradu instantních základů, palmového tuku a masných polotovarů.",
-   "url": "https://www.ceskenoviny.cz/zpravy/nova-zavazna-pravidla-pro-skolni-jidelny-stanovi-skladbu-kazdeho-denniho-jidla/2906118"
   },
   {
    "id": "2026-11-26-olomouc-restaurace-carpaccio-stec",
@@ -73,6 +183,16 @@
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202417"
   },
   {
+   "id": "2026-11-26-mzd-zverejnilo-pravidla-skolni-jidelny-zakazy",
+   "datum": "2026-11-25",
+   "zdroj": "ČTK / České noviny",
+   "stitek": "Legislativa",
+   "titulek": "Školní jídelny: zákaz instantních polévek, palmového tuku a sladidel od září 2027",
+   "kratky": "Jídelny bez instantních polévek a palmového tuku od září 2027",
+   "rada": "Začněte uchovávat jídelníčky a nákupní doklady aspoň rok a včas si v HACCP a u dodavatelů připravte náhradu instantních základů, palmového tuku a masných polotovarů.",
+   "url": "https://www.ceskenoviny.cz/zpravy/nova-zavazna-pravidla-pro-skolni-jidelny-stanovi-skladbu-kazdeho-denniho-jidla/2906118"
+  },
+  {
    "id": "2026-11-26-litvinov-zavodni-jidelna-hovezi-kazeni",
    "datum": "2026-11-25",
    "zdroj": "SZPI – Potraviny na pranýři",
@@ -83,16 +203,6 @@
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202412"
   },
   {
-   "id": "2026-11-26-vsetin-zmrzlinarna-arasidy-pistacie",
-   "datum": "2026-11-25",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Z praxe",
-   "titulek": "Zmrzlinárna ve Vsetíně: v pistáciové zmrzlině arašídy, v sorbetu pistácie",
-   "kratky": "Vsetín: arašídy v pistáciové zmrzlině",
-   "rada": "Ochucovací pasty mohou obsahovat levnější ořechy a sdílené nádobí přenáší alergeny – ověřte složení past a oddělte náčiní.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202394"
-  },
-  {
    "id": "2026-11-26-lidl-olomouc-kureci-stehna-salmonella-infantis",
    "datum": "2026-11-25",
    "zdroj": "SZPI – Potraviny na pranýři",
@@ -101,16 +211,6 @@
    "kratky": "Lidl: salmonela v rumunských kuřecích stehnech",
    "rada": "Syrové drůbeží maso berte vždy jako zdroj salmonel: oddělené prkénko, propečení na 75 °C a umytí rukou i ploch.",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202396"
-  },
-  {
-   "id": "2026-11-26-praha-6-kebab-neuvedena-soja",
-   "datum": "2026-11-25",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Z praxe",
-   "titulek": "Rychlé občerstvení v Praze 6: kebab obsahoval sóju neuvedenou mezi alergeny",
-   "kratky": "Praha 6: v kebabu neuvedená sója",
-   "rada": "U hotových kebabových a masných směsí čtěte složení od dodavatele a alergeny z něj přeneste do nabídky.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202413"
   },
   {
    "id": "2026-11-26-socialni-sluzby-uhrady-stravy-2027",
@@ -133,16 +233,6 @@
    "url": "https://www.hygpraha.cz/mimoradne-kontroly-skolnich-jidelen-v-praze-odhalily-dve-pochybeni-pri-manipulaci-s-vejci-dusledna-prevence-je-klicem-k-bezpeci-stravniku/"
   },
   {
-   "id": "2026-11-25-real-mad-honey-grayanotoxin",
-   "datum": "2026-11-24",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Varování",
-   "titulek": "SZPI: nepálský „šílený med“ REAL MAD HONEY z rozvozu obsahoval škodlivý grayanotoxin",
-   "kratky": "„Šílený med“ REAL MAD HONEY obsahoval škodlivý grayanotoxin",
-   "rada": "Exotické a „zážitkové“ potraviny zařazujte do nabídky jen od ověřeného dodavatele s doklady o bezpečnosti; přírodní toxiny patří do analýzy nebezpečí při příjmu surovin.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202411"
-  },
-  {
    "id": "2026-11-25-tempo-med-kvetovy-product-bohemia",
    "datum": "2026-11-24",
    "zdroj": "SZPI – Potraviny na pranýři",
@@ -151,16 +241,6 @@
    "kratky": "Med květový Product Bohemia nebyl med",
    "rada": "U medu a dalších často falšovaných surovin chtějte od dodavatele doklady o původu a kvalitě; hostům nabízíte jen to, co odpovídá deklaraci.",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202403"
-  },
-  {
-   "id": "2026-11-25-jidelny-prodej-nevydanych-obedu",
-   "datum": "2026-11-24",
-   "zdroj": "Jídelny.cz",
-   "stitek": "Z praxe",
-   "titulek": "Prodej nevydaných obědů ve školní jídelně: co hlídat ve vyhlášce a v HACCP",
-   "kratky": "Nevydané obědy: jak je prodat a co zapsat do HACCP",
-   "rada": "Kdo prodává zbylé porce, musí mít v HACCP stanovenou nejdelší dobu od dovaření do výdeje, postup výdeje do přinesených nádob a upozornění na okamžitou spotřebu.",
-   "url": "https://jidelny.cz/jak-na-prodej-nevydanych-obedu/"
   },
   {
    "id": "2026-11-25-snemovna-platformova-prace-kuryri",
@@ -173,6 +253,16 @@
    "url": "https://www.ceskenoviny.cz/zpravy/zakon-o-platformove-praci-snizi-ochranu-na-pracovnim-trhu-varuje-opozice/2905716"
   },
   {
+   "id": "2026-11-25-real-mad-honey-grayanotoxin",
+   "datum": "2026-11-24",
+   "zdroj": "SZPI – Potraviny na pranýři",
+   "stitek": "Varování",
+   "titulek": "SZPI: nepálský „šílený med“ REAL MAD HONEY z rozvozu obsahoval škodlivý grayanotoxin",
+   "kratky": "„Šílený med“ REAL MAD HONEY obsahoval škodlivý grayanotoxin",
+   "rada": "Exotické a „zážitkové“ potraviny zařazujte do nabídky jen od ověřeného dodavatele s doklady o bezpečnosti; přírodní toxiny patří do analýzy nebezpečí při příjmu surovin.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202411"
+  },
+  {
    "id": "2026-11-25-plaga-skolni-jidelny-zavazne-minimum",
    "datum": "2026-11-24",
    "zdroj": "ČTK / České noviny",
@@ -183,14 +273,14 @@
    "url": "https://www.ceskenoviny.cz/zpravy/plaga-pravidla-pro-skolni-jidelny-by-melo-nahradit-jednodussi-zavazne-minimum/2906118"
   },
   {
-   "id": "2026-11-26-bruntal-brokolice-flonikamid",
-   "datum": "2026-11-23",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Varování",
-   "titulek": "Velkoobchod v Bruntále: polská brokolice s 21krát překročeným limitem pesticidu",
-   "kratky": "Brokolice z Polska: pesticid 21krát nad limit",
-   "rada": "Opakované nálezy u jednoho dodavatele zeleniny jsou důvod k jeho přehodnocení v seznamu schválených dodavatelů.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202371"
+   "id": "2026-11-25-jidelny-prodej-nevydanych-obedu",
+   "datum": "2026-11-24",
+   "zdroj": "Jídelny.cz",
+   "stitek": "Z praxe",
+   "titulek": "Prodej nevydaných obědů ve školní jídelně: co hlídat ve vyhlášce a v HACCP",
+   "kratky": "Nevydané obědy: jak je prodat a co zapsat do HACCP",
+   "rada": "Kdo prodává zbylé porce, musí mít v HACCP stanovenou nejdelší dobu od dovaření do výdeje, postup výdeje do přinesených nádob a upozornění na okamžitou spotřebu.",
+   "url": "https://jidelny.cz/jak-na-prodej-nevydanych-obedu/"
   },
   {
    "id": "2026-11-26-khs-zlin-rijen-53-kontrol-11-pokut",
@@ -213,54 +303,14 @@
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202336"
   },
   {
-   "id": "2026-11-24-pfas-domaci-vejce-rafa",
-   "datum": "2026-11-23",
-   "zdroj": "ČT24",
-   "stitek": "Zajímavost",
-   "titulek": "Vejce z domácích chovů mohou mít víc PFAS než vejce z velkochovů",
-   "kratky": "Odborník varuje před PFAS ve vejcích slepic z volného výběhu",
-   "rada": "Provozy, které nakupují vejce mimo běžnou distribuci, by měly mít v HACCP ověřeného dodavatele a dohledatelný původ suroviny – chemická rizika (kontaminanty) patří do analýzy nebezpečí stejně jako mikrobiologická.",
-   "url": "https://ct24.ceskatelevize.cz/clanek/veda/domaci-vejce-mohou-obsahovat-vic-vecnych-chemikalii-nez-ta-z-velkochovu-varuje-chemik-379428"
-  },
-  {
-   "id": "2026-11-24-diety-skolni-jidelny-dobrovolne-hygienik",
-   "datum": "2026-11-23",
-   "zdroj": "ČTK / Zdravé zprávy",
-   "stitek": "Legislativa",
-   "titulek": "Diety ve školních jídelnách zůstanou dobrovolné, hygienici chtějí odborné schvalování receptur",
-   "kratky": "Dietní strava ve školních jídelnách zůstane dobrovolná",
-   "rada": "Jídelna, která diety vaří, musí mít v HACCP ošetřené oddělení dietní přípravy a křížovou kontaminaci alergeny – kontroly KHS se nemění ani po změně spotřebního koše.",
-   "url": "https://www.zdravezpravy.cz/2026/11/23/priprava-dietnich-pokrmu-zustane-pro-skolni-jidelny-dobrovolna/"
-  },
-  {
-   "id": "2026-11-24-coi-reklamace-bez-uctenky",
-   "datum": "2026-11-23",
-   "zdroj": "Svět potravin",
-   "stitek": "Z praxe",
-   "titulek": "Reklamace potravin bez účtenky: co musí prodejna uznat",
-   "kratky": "ČOI: reklamaci nelze odmítnout jen kvůli chybějící účtence",
-   "rada": "Prodejny potravin by měly mít reklamační řád v souladu se zákonem a personál proškolený, že reklamaci nelze odmítnout jen kvůli chybějící účtence.",
-   "url": "https://svet-potravin.cz/vyhodili-jste-uctenku-nevadi-zavadne-zbozi-muzete-reklamovat-i-bez-ni/"
-  },
-  {
-   "id": "2026-11-24-lidl-usti-kureci-salmonela-rumunsko-madarsko",
+   "id": "2026-11-26-bruntal-brokolice-flonikamid",
    "datum": "2026-11-23",
    "zdroj": "SZPI – Potraviny na pranýři",
    "stitek": "Varování",
-   "titulek": "Salmonela v kuřecím z Lidlu v Ústí nad Labem: čtvrtky z Rumunska a plátky z Maďarska",
-   "kratky": "Inspekce našla Salmonella Infantis ve dvou druzích kuřecího masa z Lidlu.",
-   "rada": "Syrovou drůbež berte vždy jako možný zdroj salmonely: oddělené skladování a prkénka, propečení v jádru na min. 75 °C a důsledné mytí rukou jsou kritické body HACCP.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202405"
-  },
-  {
-   "id": "2026-11-24-kaufland-brno-ryze-arborio-skudci",
-   "datum": "2026-11-23",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Varování",
-   "titulek": "Živí škůdci v rýži K classic Arborio z brněnského Kauflandu",
-   "kratky": "Inspekce našla v balení rýže na rizoto živé škůdce.",
-   "rada": "Při příjmu a skladování suchých surovin kontrolujte obaly i obsah na škůdce, dodržujte FIFO a skladujte v uzavřených nádobách – to je součást preventivní ochrany proti škůdcům v HACCP.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202382"
+   "titulek": "Velkoobchod v Bruntále: polská brokolice s 21krát překročeným limitem pesticidu",
+   "kratky": "Brokolice z Polska: pesticid 21krát nad limit",
+   "rada": "Opakované nálezy u jednoho dodavatele zeleniny jsou důvod k jeho přehodnocení v seznamu schválených dodavatelů.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202371"
   },
   {
    "id": "2026-11-24-suchdol-trampske-cigaro-po-datu",
@@ -283,6 +333,36 @@
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202401"
   },
   {
+   "id": "2026-11-24-pfas-domaci-vejce-rafa",
+   "datum": "2026-11-23",
+   "zdroj": "ČT24",
+   "stitek": "Zajímavost",
+   "titulek": "Vejce z domácích chovů mohou mít víc PFAS než vejce z velkochovů",
+   "kratky": "Odborník varuje před PFAS ve vejcích slepic z volného výběhu",
+   "rada": "Provozy, které nakupují vejce mimo běžnou distribuci, by měly mít v HACCP ověřeného dodavatele a dohledatelný původ suroviny – chemická rizika (kontaminanty) patří do analýzy nebezpečí stejně jako mikrobiologická.",
+   "url": "https://ct24.ceskatelevize.cz/clanek/veda/domaci-vejce-mohou-obsahovat-vic-vecnych-chemikalii-nez-ta-z-velkochovu-varuje-chemik-379428"
+  },
+  {
+   "id": "2026-11-24-lidl-usti-kureci-salmonela-rumunsko-madarsko",
+   "datum": "2026-11-23",
+   "zdroj": "SZPI – Potraviny na pranýři",
+   "stitek": "Varování",
+   "titulek": "Salmonela v kuřecím z Lidlu v Ústí nad Labem: čtvrtky z Rumunska a plátky z Maďarska",
+   "kratky": "Inspekce našla Salmonella Infantis ve dvou druzích kuřecího masa z Lidlu.",
+   "rada": "Syrovou drůbež berte vždy jako možný zdroj salmonely: oddělené skladování a prkénka, propečení v jádru na min. 75 °C a důsledné mytí rukou jsou kritické body HACCP.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202405"
+  },
+  {
+   "id": "2026-11-24-kaufland-brno-ryze-arborio-skudci",
+   "datum": "2026-11-23",
+   "zdroj": "SZPI – Potraviny na pranýři",
+   "stitek": "Varování",
+   "titulek": "Živí škůdci v rýži K classic Arborio z brněnského Kauflandu",
+   "kratky": "Inspekce našla v balení rýže na rizoto živé škůdce.",
+   "rada": "Při příjmu a skladování suchých surovin kontrolujte obaly i obsah na škůdce, dodržujte FIFO a skladujte v uzavřených nádobách – to je součást preventivní ochrany proti škůdcům v HACCP.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202382"
+  },
+  {
    "id": "2026-11-24-holesov-oxidovana-vina-sauvignon",
    "datum": "2026-11-23",
    "zdroj": "SZPI – Potraviny na pranýři",
@@ -293,6 +373,26 @@
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202377"
   },
   {
+   "id": "2026-11-24-diety-skolni-jidelny-dobrovolne-hygienik",
+   "datum": "2026-11-23",
+   "zdroj": "ČTK / Zdravé zprávy",
+   "stitek": "Legislativa",
+   "titulek": "Diety ve školních jídelnách zůstanou dobrovolné, hygienici chtějí odborné schvalování receptur",
+   "kratky": "Dietní strava ve školních jídelnách zůstane dobrovolná",
+   "rada": "Jídelna, která diety vaří, musí mít v HACCP ošetřené oddělení dietní přípravy a křížovou kontaminaci alergeny – kontroly KHS se nemění ani po změně spotřebního koše.",
+   "url": "https://www.zdravezpravy.cz/2026/11/23/priprava-dietnich-pokrmu-zustane-pro-skolni-jidelny-dobrovolna/"
+  },
+  {
+   "id": "2026-11-24-coi-reklamace-bez-uctenky",
+   "datum": "2026-11-23",
+   "zdroj": "Svět potravin",
+   "stitek": "Z praxe",
+   "titulek": "Reklamace potravin bez účtenky: co musí prodejna uznat",
+   "kratky": "ČOI: reklamaci nelze odmítnout jen kvůli chybějící účtence",
+   "rada": "Prodejny potravin by měly mít reklamační řád v souladu se zákonem a personál proškolený, že reklamaci nelze odmítnout jen kvůli chybějící účtence.",
+   "url": "https://svet-potravin.cz/vyhodili-jste-uctenku-nevadi-zavadne-zbozi-muzete-reklamovat-i-bez-ni/"
+  },
+  {
    "id": "2026-11-23-khs-vysocina-rijen-59-kontrol",
    "datum": "2026-11-23",
    "zdroj": "KHS Kraje Vysočina",
@@ -301,106 +401,6 @@
    "kratky": "KHS Vysočina: závažné nedostatky ve 15 z 59 provozoven",
    "rada": "Závažné nedostatky má při kontrole zhruba každá čtvrtá provozovna; pravidelný vlastní audit podle HACCP je nejlevnější pojistka.",
    "url": "https://www.khsjih.cz/stranky/6-kontroly-stravovacich-sluzeb/"
-  },
-  {
-   "id": "2026-11-23-escaide-salmonela-holandska-omacka-vejce",
-   "datum": "2026-11-23",
-   "zdroj": "Food Safety News",
-   "stitek": "Varování",
-   "titulek": "Salmonela z holandské omáčky: restaurace na Maltě použila nepasterovaná vejce",
-   "kratky": "Salmonela z holandské omáčky z nepasterovaných vajec",
-   "rada": "Do omáček a pokrmů bez dalšího tepelného ošetření (holandská omáčka, majonéza, tiramisu) používejte pasterovaná vejce a hlídejte zdravotní stav personálu.",
-   "url": "https://www.foodsafetynews.com/2026/11/spotlight-on-salmonella-outbreaks-at-escaide/"
-  },
-  {
-   "id": "2026-11-22-skolni-vyhlaska-dietni-strava-nutricni-terapeut",
-   "datum": "2026-11-22",
-   "zdroj": "Novinky.cz",
-   "stitek": "Legislativa",
-   "titulek": "Školní vyhláška: návrh ruší schvalování dietních receptů nutričním terapeutem, MZ nesouhlasí",
-   "kratky": "Návrh ruší schvalování dietních receptů, MZ nesouhlasí",
-   "rada": "Dietní strava je samostatný kritický proces: oddělená příprava, kontrola alergenů v surovinách a ověřené receptury chrání strávníky bez ohledu na to, jak dopadne vyhláška.",
-   "url": "https://www.novinky.cz/clanek/domaci-babisuv-navrh-pro-skolni-jidelny-muze-ohrozit-deti-ktere-potrebuji-dietni-stravu-40609519"
-  },
-  {
-   "id": "2026-11-21-szs-ultrazpracovane-potraviny-deti-studie",
-   "datum": "2026-11-21",
-   "zdroj": "Skutečně zdravá škola",
-   "stitek": "Zajímavost",
-   "titulek": "Skutečně zdravá škola: studie spojuje ultrazpracované potraviny s růstem BMI u dětí",
-   "kratky": "Skutečně zdravá škola: studie spojuje ultrazpracované potraviny s růstem BMI u dětí",
-   "rada": "Jídelny, bufety a automaty ve školách mohou omezovat ultrazpracované potraviny i bez povinnosti z vyhlášky.",
-   "url": "https://www.skutecnezdravaskola.cz/novinky-ze-skol/aktuality-z-programu/jak-vysoce-prumyslove-zpracovane-potraviny-meni-detsky-mozek-nova-studie-varuje-pred-jejich-vlivem-na-navyky-a-nadvahu"
-  },
-  {
-   "id": "2026-11-20-eet-vypadek-internetu-48-hodin",
-   "datum": "2026-11-20",
-   "zdroj": "Podnikatel.cz",
-   "stitek": "Legislativa",
-   "titulek": "EET 2.0: při výpadku internetu se prodává dál, tržby je nutné odeslat do 48 hodin",
-   "kratky": "EET 2.0: při výpadku odeslat tržby do 48 hodin",
-   "rada": "Mějte záložní postup pro výpadky (náhradní zařízení, mobilní data) a záznam o tom, kdy a proč výpadek nastal.",
-   "url": "https://www.podnikatel.cz/clanky/co-delat-s-eet-2-0-kdyz-se-vam-poroucha-pokladna-nebo-internetove-pripojeni/"
-  },
-  {
-   "id": "2026-11-20-kaufland-sledove-filety-k-classic-listerie",
-   "datum": "2026-11-20",
-   "zdroj": "Kaufland",
-   "stitek": "Varování",
-   "titulek": "Kaufland stahuje sleďové filety K-Classic à la Matjes kvůli listeriím",
-   "kratky": "Kaufland stahuje sleďové filety kvůli listeriím",
-   "rada": "Chlazené rybí výrobky určené k přímé konzumaci patří k nejrizikovějším kvůli listeriím, které se množí i v lednici; dodržujte teplotu do 4 °C a krátké skladování.",
-   "url": "https://www.kupi.cz/magazin/clanek/50336-kaufland-stahuje-z-prodeje-brambory-a-rybi"
-  },
-  {
-   "id": "2026-11-20-kaufland-brambory-cervene-glykoalkaloidy",
-   "datum": "2026-11-20",
-   "zdroj": "Kaufland",
-   "stitek": "Varování",
-   "titulek": "Kaufland stahuje červené brambory 1,5 kg kvůli zvýšenému obsahu solaninu",
-   "kratky": "Kaufland stahuje červené brambory kvůli solaninu",
-   "rada": "Při příjmu a přípravě brambor vyřazujte zelené, naklíčené a poškozené hlízy a skladujte je v chladu a temnu; solanin se vařením nezničí.",
-   "url": "https://spolecnost.kaufland.cz/pro-novinare/newsroom/2026/listopad/stazeni-vyrobku-konzumni-brambory-cervene-varny-typ-a-1-5-kg"
-  },
-  {
-   "id": "2026-11-20-klobuky-hospoda-trus-hlodavcu-zakaz-kuchyne",
-   "datum": "2026-11-20",
-   "zdroj": "SZPI",
-   "stitek": "Z praxe",
-   "titulek": "Hospoda na Kladensku: SZPI zakázala kuchyni a sklad kvůli trusu hlodavců",
-   "kratky": "SZPI zakázala hospodě kuchyni kvůli trusu hlodavců",
-   "rada": "Ochrana proti škůdcům (síťky, těsnění, utěsněné prostupy) a pravidelná kontrola deratizačních staniček jsou předpoklad celého HACCP; bez nich hrozí okamžitý zákaz provozu.",
-   "url": "https://www.potravinynapranyri.cz/WDetail.aspx?id=81755"
-  },
-  {
-   "id": "2026-11-19-eet-leden-bez-pokut-aplikace-1-prosince",
-   "datum": "2026-11-19",
-   "zdroj": "ČTK",
-   "stitek": "Legislativa",
-   "titulek": "EET 2.0: v lednu bez pokut, bezplatná aplikace od 1. prosince, EET OFF za 1 500 Kč měsíčně",
-   "kratky": "EET 2.0: leden bez pokut, státní aplikace od 1. prosince",
-   "rada": "Přihlášení, certifikát a vyzkoušení pokladny nenechávejte na poslední prosincový týden; leden je čas na odladění, ne na začátek příprav.",
-   "url": "https://www.ceskenoviny.cz/zpravy/2904010"
-  },
-  {
-   "id": "2026-11-19-coi-platby-kartou-zaokrouhlovani",
-   "datum": "2026-11-19",
-   "zdroj": "Svět potravin",
-   "stitek": "Z praxe",
-   "titulek": "ČOI: stánky a restaurace chybují u plateb kartou, zaokrouhlují a účtují poplatky",
-   "kratky": "ČOI: stánky a restaurace zaokrouhlují platby kartou",
-   "rada": "Při platbě kartou účtujte přesnou částku a neúčtujte poplatky za běžné karty; zaokrouhlovat se smí jen hotovost.",
-   "url": "https://svet-potravin.cz/coi-odhalila-nesvar-ceskych-obchodu-pozor-na-nej-pri-pristim-nakupu/"
-  },
-  {
-   "id": "2026-11-19-zadni-treban-hospudka-u-mlyna",
-   "datum": "2026-11-19",
-   "zdroj": "SZPI / Potraviny na pranýři",
-   "stitek": "Z praxe",
-   "titulek": "SZPI: v hospůdce na Praze-západ zanedbaný úklid, špinavé chladničky, kouření a zvířata v provozu",
-   "kratky": "SZPI: v hospůdce zanedbaný úklid, kouření a zvířata v provozu",
-   "rada": "Sanitační plán a pravidelný odvoz odpadu jsou základ správné hygienické praxe; zvířata a kouření do provozu nepatří nikdy.",
-   "url": "https://www.potravinynapranyri.cz/WDetail.aspx?id=81754"
   }
  ],
  "terminy": [

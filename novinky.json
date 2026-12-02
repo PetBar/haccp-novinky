@@ -1,7 +1,77 @@
 {
  "verze": 1,
- "aktualizovano": "2026-12-01T07:09:40+01:00",
+ "aktualizovano": "2026-12-02T06:59:41+01:00",
  "zpravy": [
+  {
+   "id": "2026-12-02-eet-aplikace-moje-eet-spustena",
+   "datum": "2026-12-01",
+   "zdroj": "Finanční správa / Ministerstvo financí",
+   "stitek": "Legislativa",
+   "titulek": "EET 2.0: bezplatná aplikace MOJE eet už běží, evidovat se musí od 1. ledna",
+   "kratky": "Aplikace MOJE eet běží od 1. 12., limit dvě provozovny a čtyři uživatelé",
+   "rada": "Malé provozy (stánky, food trucky, kavárny) by si měly aplikaci vyzkoušet ještě v prosinci, nastavit přístupy obsluhy a mít jasný postup pro výpadek, aby od ledna nevznikly chyby v evidenci.",
+   "url": "https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/nejmensim-podnikatelum-k-eet-2-0-postaci-mobil"
+  },
+  {
+   "id": "2026-12-02-kaufland-kurim-hovezi-tatarak-gurmet-listerie",
+   "datum": "2026-12-01",
+   "zdroj": "SZPI – Potraviny na pranýři",
+   "stitek": "Varování",
+   "titulek": "Listerie v hovězím tataráku GURMET z Kauflandu v Kuřimi",
+   "kratky": "Inspekce našla listerie v tataráku GURMET od Bidfood Kralupy",
+   "rada": "Tatarák je syrová rizikovější potravina: hlídejte dodavatele a teplotu do 4 °C už při příjmu a podávejte ho jen v rámci doby použitelnosti, jak to stanoví váš HACCP plán.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202408"
+  },
+  {
+   "id": "2026-12-02-vildstejn-restaurace-jelen-svickova-veprove",
+   "datum": "2026-12-01",
+   "zdroj": "SZPI – Potraviny na pranýři",
+   "stitek": "Z praxe",
+   "titulek": "Restaurace na Chebsku nabízela jelení svíčkovou, inspekce v ní našla vepřové",
+   "kratky": "Jelení svíčková v restauraci na Chebsku byla z vepřového",
+   "rada": "Název pokrmu v jídelním lístku musí odpovídat skutečné surovině; při náhradě masa (např. kvůli výpadku dodávky) je nutné změnit i označení na lístku.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202391"
+  },
+  {
+   "id": "2026-12-02-lidl-plzen-harzer-minis-plisen",
+   "datum": "2026-12-01",
+   "zdroj": "SZPI – Potraviny na pranýři",
+   "stitek": "Varování",
+   "titulek": "Plesnivé tvarůžky Harzer Minis v plzeňském Lidlu",
+   "kratky": "Tři balení Harzer Minis z Lidlu v Plzni měla plíseň",
+   "rada": "Chlazené zboží kontrolujte při příjmu i v regálu a balení se známkami kažení okamžitě vyřaďte, i když je ještě v době použitelnosti.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202428"
+  },
+  {
+   "id": "2026-12-02-velka-bystrice-rajcata-chlorfenapyr",
+   "datum": "2026-12-01",
+   "zdroj": "SZPI – Potraviny na pranýři",
+   "stitek": "Varování",
+   "titulek": "Polská rajčata z velkoobchodu na Olomoucku s nadlimitním pesticidem",
+   "kratky": "Rajčata z Polska překročila limit pesticidu dvojnásobně",
+   "rada": "Ovoce a zeleninu nakupujte od prověřených dodavatelů, uchovávejte doklady o původu kvůli dohledatelnosti a před použitím je důkladně omyjte.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202419"
+  },
+  {
+   "id": "2026-12-02-escaide-listerie-hummus-odpad-kuchyne",
+   "datum": "2026-12-01",
+   "zdroj": "Food Safety News",
+   "stitek": "Varování",
+   "titulek": "Listerie z kuchyňského odpadu: v Anglii onemocněli dva novorozenci po hummusu",
+   "kratky": "Zdrojem listerií v hummusu byla kontaminovaná odpadní trubka kuchyně",
+   "rada": "Listerie umí přetrvávat v odpadech, výlevkách a těžko čistitelných místech kuchyně, proto do sanitačního programu a ověřování (stěry) patří i odpady a jejich okolí, ne jen pracovní plochy.",
+   "url": "https://www.foodsafetynews.com/2026/12/listeria-cereulide-and-e-coli-incidents-detailed-at-eu-event/"
+  },
+  {
+   "id": "2026-12-02-szu-stanovisko-skolni-vyhlaska-pozastavit",
+   "datum": "2026-11-30",
+   "zdroj": "Státní zdravotní ústav",
+   "stitek": "Legislativa",
+   "titulek": "SZÚ chce pozastavit novou školní vyhlášku: bez závazných norem hrozí víc polotovarů",
+   "kratky": "SZÚ žádá přepracovat pravidla pro školní jídelny",
+   "rada": "Jídelny by si měly i při nezávazných normách dál vést jídelníčky a záznamy o skladbě stravy (podle SZÚ je povinnost evidovat je nejméně rok) a hlídat kvalitu surovin u dodavatelů – stejně jako u HACCP platí, že co není zapsané, nelze doložit.",
+   "url": "https://denikn.cz/minuta/2274551"
+  },
   {
    "id": "2026-12-01-khs-liberec-3-ctvrtleti-181-kontrol",
    "datum": "2026-11-30",
@@ -13,16 +83,6 @@
    "url": "https://www.khslbc.cz/aktuality/statni-zdravotni-dozor-v-provozovnach-spolecneho-stravovani-a-predmetu-bezneho-uzivani-v-libereckem-kraji-ve-3-ctvrtleti-2026"
   },
   {
-   "id": "2026-12-01-rana-restaurace-mysi-trus",
-   "datum": "2026-11-30",
-   "zdroj": "SZPI",
-   "stitek": "Z praxe",
-   "titulek": "Restaurace v obci Raná na Lounsku: inspekce ji uzavřela kvůli myšímu trusu",
-   "kratky": "Lounsko: restaurace zavřena kvůli myšímu trusu",
-   "rada": "Ochrana proti škůdcům patří k předpokladovým programům HACCP: utěsněné otvory, pravidelná deratizace se záznamy a denní kontrola skladů, kde se poškozené potraviny musí hned vyřadit.",
-   "url": "https://www.potravinynapranyri.cz/WDetail.aspx?id=81757"
-  },
-  {
    "id": "2026-12-01-studene-jidlo-reklamace-teplota",
    "datum": "2026-11-30",
    "zdroj": "Svět potravin",
@@ -31,6 +91,16 @@
    "kratky": "Teplé jídlo nejméně 60 °C, jinak hrozí reklamace",
    "rada": "Teplota při výdeji je kritický bod: měřte ji vpichovým teploměrem, zapisujte a vychladlé jídlo neohřívejte opakovaně – reklamaci i kontrolu pak snadno ustojíte.",
    "url": "https://svet-potravin.cz/v-restauraci-vam-prinesou-studene-jidlo-a-tvrdi-ze-je-to-v-poradku-mate-pravo-na-reklamaci-i-vraceni-penez/"
+  },
+  {
+   "id": "2026-12-01-rana-restaurace-mysi-trus",
+   "datum": "2026-11-30",
+   "zdroj": "SZPI",
+   "stitek": "Z praxe",
+   "titulek": "Restaurace v obci Raná na Lounsku: inspekce ji uzavřela kvůli myšímu trusu",
+   "kratky": "Lounsko: restaurace zavřena kvůli myšímu trusu",
+   "rada": "Ochrana proti škůdcům patří k předpokladovým programům HACCP: utěsněné otvory, pravidelná deratizace se záznamy a denní kontrola skladů, kde se poškozené potraviny musí hned vyřadit.",
+   "url": "https://www.potravinynapranyri.cz/WDetail.aspx?id=81757"
   },
   {
    "id": "2026-11-30-pultovy-prodej-odchylka-5-procent",
@@ -331,76 +401,6 @@
    "kratky": "Zlínsko: 53 kontrol, 11 pokut, chybí hlavně osobní hygiena",
    "rada": "Osobní hygiena personálu a pravidelný úklid podle sanitačního plánu jsou nejčastější důvod pokut – mějte je zapsané a kontrolované.",
    "url": "https://www.khszlin.cz/khs-zlinskeho-kraje/bezpecne-potraviny-nejsou-samozrejmosti-stoji-za-nimi-desitky-kontrol-kazdy-mesic-kontroly-oddeleni-hygieny-vyzivy-za-rijen-2026/"
-  },
-  {
-   "id": "2026-11-26-jesenice-thajska-bazalka-pesticidy",
-   "datum": "2026-11-23",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Varování",
-   "titulek": "Thajská bazalka z velkoobchodu u Prahy: limity pesticidů až pětkrát překročené",
-   "kratky": "Thajská bazalka z velkoobchodu s pesticidy nad limit",
-   "rada": "U dovážených bylin a zeleniny od asijských velkoobchodů chtějte doklady o původu a sledujte stažené šarže na Potravinách na pranýři.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202336"
-  },
-  {
-   "id": "2026-11-24-pfas-domaci-vejce-rafa",
-   "datum": "2026-11-23",
-   "zdroj": "ČT24",
-   "stitek": "Zajímavost",
-   "titulek": "Vejce z domácích chovů mohou mít víc PFAS než vejce z velkochovů",
-   "kratky": "Odborník varuje před PFAS ve vejcích slepic z volného výběhu",
-   "rada": "Provozy, které nakupují vejce mimo běžnou distribuci, by měly mít v HACCP ověřeného dodavatele a dohledatelný původ suroviny – chemická rizika (kontaminanty) patří do analýzy nebezpečí stejně jako mikrobiologická.",
-   "url": "https://ct24.ceskatelevize.cz/clanek/veda/domaci-vejce-mohou-obsahovat-vic-vecnych-chemikalii-nez-ta-z-velkochovu-varuje-chemik-379428"
-  },
-  {
-   "id": "2026-11-24-diety-skolni-jidelny-dobrovolne-hygienik",
-   "datum": "2026-11-23",
-   "zdroj": "ČTK / Zdravé zprávy",
-   "stitek": "Legislativa",
-   "titulek": "Diety ve školních jídelnách zůstanou dobrovolné, hygienici chtějí odborné schvalování receptur",
-   "kratky": "Dietní strava ve školních jídelnách zůstane dobrovolná",
-   "rada": "Jídelna, která diety vaří, musí mít v HACCP ošetřené oddělení dietní přípravy a křížovou kontaminaci alergeny – kontroly KHS se nemění ani po změně spotřebního koše.",
-   "url": "https://www.zdravezpravy.cz/2026/11/23/priprava-dietnich-pokrmu-zustane-pro-skolni-jidelny-dobrovolna/"
-  },
-  {
-   "id": "2026-11-24-coi-reklamace-bez-uctenky",
-   "datum": "2026-11-23",
-   "zdroj": "Svět potravin",
-   "stitek": "Z praxe",
-   "titulek": "Reklamace potravin bez účtenky: co musí prodejna uznat",
-   "kratky": "ČOI: reklamaci nelze odmítnout jen kvůli chybějící účtence",
-   "rada": "Prodejny potravin by měly mít reklamační řád v souladu se zákonem a personál proškolený, že reklamaci nelze odmítnout jen kvůli chybějící účtence.",
-   "url": "https://svet-potravin.cz/vyhodili-jste-uctenku-nevadi-zavadne-zbozi-muzete-reklamovat-i-bez-ni/"
-  },
-  {
-   "id": "2026-11-24-lidl-usti-kureci-salmonela-rumunsko-madarsko",
-   "datum": "2026-11-23",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Varování",
-   "titulek": "Salmonela v kuřecím z Lidlu v Ústí nad Labem: čtvrtky z Rumunska a plátky z Maďarska",
-   "kratky": "Inspekce našla Salmonella Infantis ve dvou druzích kuřecího masa z Lidlu.",
-   "rada": "Syrovou drůbež berte vždy jako možný zdroj salmonely: oddělené skladování a prkénka, propečení v jádru na min. 75 °C a důsledné mytí rukou jsou kritické body HACCP.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202405"
-  },
-  {
-   "id": "2026-11-24-kaufland-brno-ryze-arborio-skudci",
-   "datum": "2026-11-23",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Varování",
-   "titulek": "Živí škůdci v rýži K classic Arborio z brněnského Kauflandu",
-   "kratky": "Inspekce našla v balení rýže na rizoto živé škůdce.",
-   "rada": "Při příjmu a skladování suchých surovin kontrolujte obaly i obsah na škůdce, dodržujte FIFO a skladujte v uzavřených nádobách – to je součást preventivní ochrany proti škůdcům v HACCP.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202382"
-  },
-  {
-   "id": "2026-11-24-suchdol-trampske-cigaro-po-datu",
-   "datum": "2026-11-23",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Varování",
-   "titulek": "Prošlé a zkažené Trampské cigáro v prodejně Hruška v Suchdolu nad Odrou",
-   "kratky": "Masný výrobek byl po datu použitelnosti, slizký a páchl rozkladem.",
-   "rada": "U chlazených masných výrobků hlídejte datum použitelnosti denně a prošlé zboží okamžitě vyřaďte – po datu použitelnosti se potravina nesmí prodat ani použít v kuchyni.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202379"
   }
  ],
  "terminy": [

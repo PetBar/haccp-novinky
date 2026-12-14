@@ -1,7 +1,67 @@
 {
  "verze": 1,
- "aktualizovano": "2026-12-11T07:05:16+01:00",
+ "aktualizovano": "2026-12-14T07:13:03+01:00",
  "zpravy": [
+  {
+   "id": "2026-12-14-velke-hamry-obchod-skudci-thajska-ryze",
+   "datum": "2026-12-11",
+   "zdroj": "SZPI – Potraviny na pranýři",
+   "stitek": "Z praxe",
+   "titulek": "Obchod ve Velkých Hamrech: thajská rýže napadená škůdci",
+   "kratky": "Velké Hamry: škůdci v thajské rýži",
+   "rada": "Velká balení rýže a luštěnin skladujte v uzavíratelných nádobách a při příjmu i výdeji kontrolujte, zda v nich nejsou larvy a pavučinky.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202363"
+  },
+  {
+   "id": "2026-12-14-litomerice-obchod-skudci-ryze-kroupy-caj",
+   "datum": "2026-12-11",
+   "zdroj": "SZPI – Potraviny na pranýři",
+   "stitek": "Z praxe",
+   "titulek": "Obchod v Litoměřicích: živí škůdci v rýži, kroupách i čaji, kroupy po datu",
+   "kratky": "Litoměřice: škůdci v rýži, kroupách i čaji",
+   "rada": "Suché zásoby se musí pravidelně kontrolovat na škůdce a data; jeden napadený pytel stačí, aby se hmyz rozšířil po celém skladu.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202456"
+  },
+  {
+   "id": "2026-12-14-gyros-hranolky-neuvedeny-lepek-soja",
+   "datum": "2026-12-11",
+   "zdroj": "SZPI – Potraviny na pranýři",
+   "stitek": "Z praxe",
+   "titulek": "Gyros s hranolky: inspekce našla lepek a sóju, které chyběly v alergenech",
+   "kratky": "Gyros: neuvedený lepek a sója v alergenech",
+   "rada": "Alergeny se musí uvádět podle skutečné receptury včetně kořenících směsí a marinád – u gyrosu se lepek a sója skrývají často právě v nich.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202448"
+  },
+  {
+   "id": "2026-12-14-action-med-bees-flower-falsovany",
+   "datum": "2026-12-11",
+   "zdroj": "SZPI – Potraviny na pranýři",
+   "stitek": "Varování",
+   "titulek": "Action: med BEE'S FLOWER HONEY v dávkovači podle inspekce nebyl med",
+   "kratky": "Action: falšovaný med BEE'S FLOWER HONEY",
+   "rada": "U medu kupovaného pro kuchyni nebo snídaně se vyplatí ověřit dodavatele – falšované medy se v řetězcích objevují opakovaně.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202398"
+  },
+  {
+   "id": "2026-12-14-praha-hygiena-listopad-140-kontrol-155-tisic",
+   "datum": "2026-12-10",
+   "zdroj": "Hygienická stanice hl. m. Prahy",
+   "stitek": "Z praxe",
+   "titulek": "Pražská hygiena v listopadu: 140 kontrol, 17 pokut za 155 tisíc Kč, plíseň i ve výrobníku ledu",
+   "kratky": "Praha: 140 kontrol stravování, pokuty 155 tisíc Kč",
+   "rada": "Výrobník ledu, mrazáky a chladničky patří do sanitačního plánu se záznamy – hygienici je kontrolují stejně jako kuchyň a HACCP postupy.",
+   "url": "https://www.hygpraha.cz/kontroly-stravovacich-zarizeni-na-uzemi-hlavniho-mesta-prahy-v-listopadu-2026/"
+  },
+  {
+   "id": "2026-12-14-eu-zoonozy-2025-vejce-salmonela-bacillus-cereus",
+   "datum": "2026-12-10",
+   "zdroj": "ECDC a EFSA",
+   "stitek": "Varování",
+   "titulek": "EU za rok 2025: nejvíc hospitalizací po jídle způsobila salmonela z vajec",
+   "kratky": "EU: salmonela z vajec vede, úmrtí po jídle +55 %",
+   "rada": "Vejce, hotové pokrmy a hovězí jsou kritické body: pasterovaná vejce do studených omáček, rychlé zchlazení a důsledné propečení patří do každého HACCP plánu.",
+   "url": "https://www.ecdc.europa.eu/en/publications-data/european-union-one-health-2025-zoonoses-report"
+  },
   {
    "id": "2026-12-11-eet-zkusebni-provoz-druha-polovina-prosince",
    "datum": "2026-12-10",
@@ -21,6 +81,16 @@
    "kratky": "EET OFF: žádost do 11. 1. 2027, výjimka stojí 1 400 Kč měsíčně",
    "rada": "Malý stánek, food truck nebo kavárna v paušálu by si měli do Vánoc spočítat, zda se jim víc vyplatí 1 400 Kč měsíčně, nebo evidence, a rozhodnutí stihnout do 11. ledna.",
    "url": "https://www.e15.cz/finexpert/danove-priznani/startuji-prihlasky-k-eet-off-vyjimka-z-evidence-vyjde-na-1-400-korun-mesicne-1437959"
+  },
+  {
+   "id": "2026-12-14-eet-kontroly-cilene-hlavni-od-dubna",
+   "datum": "2026-12-09",
+   "zdroj": "ČTK",
+   "stitek": "Legislativa",
+   "titulek": "EET 2.0: kontroly budou cílené, v prvním čtvrtletí hlavně registrace, naostro od dubna",
+   "kratky": "EET 2.0: cílené kontroly, naostro od dubna 2027",
+   "rada": "Kdo ještě není přihlášený k EET 2.0, má to stihnout v lednu – v prvním čtvrtletí se kontroluje hlavně registrace.",
+   "url": "https://www.ceskenoviny.cz/zpravy/2913019"
   },
   {
    "id": "2026-12-11-plzen-vyrobna-rozvoz-jidel-uzavrena-trus",
@@ -331,76 +401,6 @@
    "kratky": "Inspekce našla listerie v tataráku GURMET od Bidfood Kralupy",
    "rada": "Tatarák je syrová rizikovější potravina: hlídejte dodavatele a teplotu do 4 °C už při příjmu a podávejte ho jen v rámci doby použitelnosti, jak to stanoví váš HACCP plán.",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202408"
-  },
-  {
-   "id": "2026-12-02-escaide-listerie-hummus-odpad-kuchyne",
-   "datum": "2026-12-01",
-   "zdroj": "Food Safety News",
-   "stitek": "Varování",
-   "titulek": "Listerie z kuchyňského odpadu: v Anglii onemocněli dva novorozenci po hummusu",
-   "kratky": "Zdrojem listerií v hummusu byla kontaminovaná odpadní trubka kuchyně",
-   "rada": "Listerie umí přetrvávat v odpadech, výlevkách a těžko čistitelných místech kuchyně, proto do sanitačního programu a ověřování (stěry) patří i odpady a jejich okolí, ne jen pracovní plochy.",
-   "url": "https://www.foodsafetynews.com/2026/12/listeria-cereulide-and-e-coli-incidents-detailed-at-eu-event/"
-  },
-  {
-   "id": "2026-12-02-eet-aplikace-moje-eet-spustena",
-   "datum": "2026-12-01",
-   "zdroj": "Finanční správa / Ministerstvo financí",
-   "stitek": "Legislativa",
-   "titulek": "EET 2.0: bezplatná aplikace MOJE eet už běží, evidovat se musí od 1. ledna",
-   "kratky": "Aplikace MOJE eet běží od 1. 12., limit dvě provozovny a čtyři uživatelé",
-   "rada": "Malé provozy (stánky, food trucky, kavárny) by si měly aplikaci vyzkoušet ještě v prosinci, nastavit přístupy obsluhy a mít jasný postup pro výpadek, aby od ledna nevznikly chyby v evidenci.",
-   "url": "https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/nejmensim-podnikatelum-k-eet-2-0-postaci-mobil"
-  },
-  {
-   "id": "2026-12-03-skolni-vyhlaska-komise-lrv-nedoporucuje",
-   "datum": "2026-11-30",
-   "zdroj": "Zdravotnický deník",
-   "stitek": "Legislativa",
-   "titulek": "Nová pravidla pro školní jídelny: vládní legislativci je nedoporučují, rozhodne ministr Plaga",
-   "kratky": "Legislativci nedoporučují novou vyhlášku o školním stravování",
-   "rada": "Školní jídelny by zatím neměly nic měnit a dál se řídit platnou vyhláškou 107/2005 Sb.; HACCP, teplotní režimy a alergeny hygiena kontroluje bez ohledu na to, jak spor o výživové normy dopadne.",
-   "url": "https://www.zdravotnickydenik.cz/2026/11/nova-pravidla-pro-skolni-jidelny-narazila/"
-  },
-  {
-   "id": "2026-12-02-szu-stanovisko-skolni-vyhlaska-pozastavit",
-   "datum": "2026-11-30",
-   "zdroj": "Státní zdravotní ústav",
-   "stitek": "Legislativa",
-   "titulek": "SZÚ chce pozastavit novou školní vyhlášku: bez závazných norem hrozí víc polotovarů",
-   "kratky": "SZÚ žádá přepracovat pravidla pro školní jídelny",
-   "rada": "Jídelny by si měly i při nezávazných normách dál vést jídelníčky a záznamy o skladbě stravy (podle SZÚ je povinnost evidovat je nejméně rok) a hlídat kvalitu surovin u dodavatelů – stejně jako u HACCP platí, že co není zapsané, nelze doložit.",
-   "url": "https://denikn.cz/minuta/2274551"
-  },
-  {
-   "id": "2026-12-01-studene-jidlo-reklamace-teplota",
-   "datum": "2026-11-30",
-   "zdroj": "Svět potravin",
-   "stitek": "Z praxe",
-   "titulek": "Studené jídlo lze reklamovat: teplé pokrmy se mají vydávat aspoň při 60 °C",
-   "kratky": "Teplé jídlo nejméně 60 °C, jinak hrozí reklamace",
-   "rada": "Teplota při výdeji je kritický bod: měřte ji vpichovým teploměrem, zapisujte a vychladlé jídlo neohřívejte opakovaně – reklamaci i kontrolu pak snadno ustojíte.",
-   "url": "https://svet-potravin.cz/v-restauraci-vam-prinesou-studene-jidlo-a-tvrdi-ze-je-to-v-poradku-mate-pravo-na-reklamaci-i-vraceni-penez/"
-  },
-  {
-   "id": "2026-12-01-rana-restaurace-mysi-trus",
-   "datum": "2026-11-30",
-   "zdroj": "SZPI",
-   "stitek": "Z praxe",
-   "titulek": "Restaurace v obci Raná na Lounsku: inspekce ji uzavřela kvůli myšímu trusu",
-   "kratky": "Lounsko: restaurace zavřena kvůli myšímu trusu",
-   "rada": "Ochrana proti škůdcům patří k předpokladovým programům HACCP: utěsněné otvory, pravidelná deratizace se záznamy a denní kontrola skladů, kde se poškozené potraviny musí hned vyřadit.",
-   "url": "https://www.potravinynapranyri.cz/WDetail.aspx?id=81757"
-  },
-  {
-   "id": "2026-12-01-khs-liberec-3-ctvrtleti-181-kontrol",
-   "datum": "2026-11-30",
-   "zdroj": "KHS Libereckého kraje",
-   "stitek": "Z praxe",
-   "titulek": "Liberecká hygiena: 181 kontrol stravování, 41 pokut a likvidace prošlých potravin",
-   "kratky": "Liberecko: 181 kontrol stravování, pokuty 144 500 Kč",
-   "rada": "Prošlé potraviny ve skladu jsou nejsnazší cesta k pokutě: zaveďte pravidlo FIFO, pravidelnou kontrolu dat použitelnosti a jasné označení otevřených a zamražených surovin.",
-   "url": "https://www.khslbc.cz/aktuality/statni-zdravotni-dozor-v-provozovnach-spolecneho-stravovani-a-predmetu-bezneho-uzivani-v-libereckem-kraji-ve-3-ctvrtleti-2026"
   }
  ],
  "terminy": [

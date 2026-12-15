@@ -1,7 +1,27 @@
 {
  "verze": 1,
- "aktualizovano": "2026-12-14T07:13:03+01:00",
+ "aktualizovano": "2026-12-15T06:58:43+01:00",
  "zpravy": [
+  {
+   "id": "2026-12-15-chripkova-epidemie-szu-1563",
+   "datum": "2026-12-14",
+   "zdroj": "ČTK",
+   "stitek": "Varování",
+   "titulek": "V Česku je chřipková epidemie, nemocných za týden přibylo o 11 %",
+   "kratky": "Chřipková epidemie: nemocných za týden o 11 % víc",
+   "rada": "Připravte zástupy na vánoční směny a nepouštějte nemocné lidi k jídlu: zdravotní stav personálu a mytí rukou patří do zásad osobní hygieny v HACCP.",
+   "url": "https://www.ceskenoviny.cz/zpravy/v-cr-je-chripkova-epidemie-pacientu-pribylo-ve-vsech-vekovych-skupinach/2915426"
+  },
+  {
+   "id": "2026-12-15-moje-dane-prihlaseni-datovou-schrankou-obnoveno",
+   "datum": "2026-12-13",
+   "zdroj": "Finanční správa",
+   "stitek": "Oznámení",
+   "titulek": "EET 2.0: přihlášení přes datovou schránku po výpadku znovu funguje",
+   "kratky": "EET 2.0: přihlášení přes datovou schránku zase funguje",
+   "rada": "Kdo přihlášku k EET 2.0 kvůli výpadku odložil, může ji dokončit; povinnost evidovat tržby začíná 1. ledna 2027.",
+   "url": "https://eet.gov.cz/cs/informacni-servis"
+  },
   {
    "id": "2026-12-14-velke-hamry-obchod-skudci-thajska-ryze",
    "datum": "2026-12-11",
@@ -381,26 +401,6 @@
    "kratky": "Rajčata z Polska překročila limit pesticidu dvojnásobně",
    "rada": "Ovoce a zeleninu nakupujte od prověřených dodavatelů, uchovávejte doklady o původu kvůli dohledatelnosti a před použitím je důkladně omyjte.",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202419"
-  },
-  {
-   "id": "2026-12-02-lidl-plzen-harzer-minis-plisen",
-   "datum": "2026-12-01",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Varování",
-   "titulek": "Plesnivé tvarůžky Harzer Minis v plzeňském Lidlu",
-   "kratky": "Tři balení Harzer Minis z Lidlu v Plzni měla plíseň",
-   "rada": "Chlazené zboží kontrolujte při příjmu i v regálu a balení se známkami kažení okamžitě vyřaďte, i když je ještě v době použitelnosti.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202428"
-  },
-  {
-   "id": "2026-12-02-kaufland-kurim-hovezi-tatarak-gurmet-listerie",
-   "datum": "2026-12-01",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Varování",
-   "titulek": "Listerie v hovězím tataráku GURMET z Kauflandu v Kuřimi",
-   "kratky": "Inspekce našla listerie v tataráku GURMET od Bidfood Kralupy",
-   "rada": "Tatarák je syrová rizikovější potravina: hlídejte dodavatele a teplotu do 4 °C už při příjmu a podávejte ho jen v rámci doby použitelnosti, jak to stanoví váš HACCP plán.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202408"
   }
  ],
  "terminy": [

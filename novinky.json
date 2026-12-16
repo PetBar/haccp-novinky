@@ -1,7 +1,47 @@
 {
  "verze": 1,
- "aktualizovano": "2026-12-15T06:58:43+01:00",
+ "aktualizovano": "2026-12-16T07:04:12+01:00",
  "zpravy": [
+  {
+   "id": "2026-12-16-vlhlavy-ptaci-chripka-h5n1-malochov",
+   "datum": "2026-12-15",
+   "zdroj": "ČTK",
+   "stitek": "Varování",
+   "titulek": "Ptačí chřipka je zpět v Česku, ohnisko potvrdili v malochovu na Českobudějovicku",
+   "kratky": "Ptačí chřipka zpět v Česku: ohnisko na Českobudějovicku",
+   "rada": "Vejce a drůbež kupujte jen od dohledatelného dodavatele s doklady o původu; pokud berete od malochovatele z okolí, ověřte si, zda neleží v uzavřeném pásmu.",
+   "url": "https://ceskobudejovicky.denik.cz/zpravy-region/ptaci-chripka-ve-vlhlavech-na-ceskobudejovicku-veterinari-potvrdili-ohnisko/"
+  },
+  {
+   "id": "2026-12-16-slovensko-kaufland-matjes-listerie-vsechna-baleni",
+   "datum": "2026-12-15",
+   "zdroj": "Kaufland SR, ŠVPS SR",
+   "stitek": "Varování",
+   "titulek": "Kaufland na Slovensku stahuje kvůli listeriím všechna balení sleďových filetů K-Classic",
+   "kratky": "Slovensko: Kaufland stahuje všechny sleďové filety K-Classic",
+   "rada": "Pokud máte tyto filety ve skladu, raději je nevydávejte a ověřte šarži u prodejce: listerie se množí i v lednici a ryby v oleji se už před podáváním neohřívají.",
+   "url": "https://regiony.zoznam.sk/retazec-pred-vianocami-varuje-zakaznikov-v-oblubenej-rybej-pochutke-odhalili-nebezpecnu-bakteriu/"
+  },
+  {
+   "id": "2026-12-16-sezimovo-usti-napoj-aloe-vera-tary-drink-vitaminy",
+   "datum": "2026-12-15",
+   "zdroj": "SZPI – Potraviny na pranýři",
+   "stitek": "Z praxe",
+   "titulek": "Nápoje To The Moon a Tary Drink měly méně vitamínů, než sliboval obal",
+   "kratky": "Dva nápoje měly méně vitamínů, než sliboval obal",
+   "rada": "Pokud na nápojovém lístku lákáte na vitamíny nebo zdravotní přínos, odpovídáte za pravdivost údaje; držte se etikety a mějte k ní podklad od dodavatele.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202441"
+  },
+  {
+   "id": "2026-12-16-norma-jablonne-malinovy-dzem-jaco-gold",
+   "datum": "2026-12-15",
+   "zdroj": "SZPI – Potraviny na pranýři",
+   "stitek": "Z praxe",
+   "titulek": "Norma: malinový džem JACO Gold měl méně malin, než sliboval obal, a neuvedený sorbitol",
+   "kratky": "Norma: v malinovém džemu JACO Gold chyběly maliny",
+   "rada": "U džemů a náplní do dezertů si od dodavatele vyžádejte specifikaci; co je v surovině navíc, chybí pak i v údajích, které dáváte hostům.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202446"
+  },
   {
    "id": "2026-12-15-chripkova-epidemie-szu-1563",
    "datum": "2026-12-14",
@@ -155,7 +195,7 @@
   {
    "id": "2026-12-11-globus-cedar-jeden-tag-stazeni",
    "datum": "2026-12-08",
-   "zdroj": "Globus, Deník.cz, TN.cz",
+   "zdroj": "Globus",
    "stitek": "Varování",
    "titulek": "Globus stahuje strouhaný čedar Jeden Tag 200 g s trvanlivostí do 21. 2. 2027",
    "kratky": "Globus stahuje strouhaný čedar Jeden Tag 200 g",
@@ -245,7 +285,7 @@
   {
    "id": "2026-12-07-skolni-vyhlaska-247-2026-ve-sbirce",
    "datum": "2026-12-04",
-   "zdroj": "Sbírka zákonů – MŠMT v dohodě s MZd",
+   "zdroj": "Sbírka zákonů",
    "stitek": "Legislativa",
    "titulek": "Nová vyhláška o školním stravování vyšla ve Sbírce, platí od 1. září 2027",
    "kratky": "Školní vyhláška 247/2026 Sb. vyšla, platí od 1. 9. 2027",
@@ -361,46 +401,6 @@
    "kratky": "Pečení přes noc v jídelně: hlídat jádro, zchlazení a záznamy",
    "rada": "Každá nízkoteplotní metoda potřebuje v HACCP vlastní analýzu nebezpečí a kritický bod: teplotu v jádře, zapsaný záznam a předem daný postup při výpadku proudu, jinak se surovina vyřadí.",
    "url": "https://jidelny.cz/nebojte-se-varit-pres-noc-velky-pruvodce-nizkoteplotnim-varenim-ve-skolnich-jidelnach-dil-1/"
-  },
-  {
-   "id": "2026-12-03-hruska-rokytnice-sunka-salam-kazeni",
-   "datum": "2026-12-02",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Varování",
-   "titulek": "Hruška u Přerova prodávala šunku a salám se známkami kažení, salám i po datu",
-   "kratky": "Šunka a salám z pultu Hrušky se kazily, salám byl po datu",
-   "rada": "U načatých uzenin na pultu hlídejte datum použitelnosti, teplotu chlazení a smyslové vlastnosti – zboží po datu nebo se známkami kažení vyřaďte a nedoprodávejte.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202435"
-  },
-  {
-   "id": "2026-12-03-cizinecky-zakon-240-2026",
-   "datum": "2026-12-02",
-   "zdroj": "Sbírka zákonů",
-   "stitek": "Legislativa",
-   "titulek": "Vyšel nový cizinecký zákon: zaměstnavatelé cizinců budou garanty jejich pobytu",
-   "kratky": "Nový cizinecký zákon 240/2026 Sb. mění povinnosti zaměstnavatelů",
-   "rada": "Hotely, restaurace, jídelny a výrobny se zahraničními zaměstnanci by si měly včas zjistit, od kdy zákon platí, a připravit evidenci a elektronickou komunikaci s úřady.",
-   "url": "https://www.epravo.cz/top/zakony/sbirka-zakonu/sb/2026/240"
-  },
-  {
-   "id": "2026-12-02-vildstejn-restaurace-jelen-svickova-veprove",
-   "datum": "2026-12-01",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Z praxe",
-   "titulek": "Restaurace na Chebsku nabízela jelení svíčkovou, inspekce v ní našla vepřové",
-   "kratky": "Jelení svíčková v restauraci na Chebsku byla z vepřového",
-   "rada": "Název pokrmu v jídelním lístku musí odpovídat skutečné surovině; při náhradě masa (např. kvůli výpadku dodávky) je nutné změnit i označení na lístku.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202391"
-  },
-  {
-   "id": "2026-12-02-velka-bystrice-rajcata-chlorfenapyr",
-   "datum": "2026-12-01",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Varování",
-   "titulek": "Polská rajčata z velkoobchodu na Olomoucku s nadlimitním pesticidem",
-   "kratky": "Rajčata z Polska překročila limit pesticidu dvojnásobně",
-   "rada": "Ovoce a zeleninu nakupujte od prověřených dodavatelů, uchovávejte doklady o původu kvůli dohledatelnosti a před použitím je důkladně omyjte.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202419"
   }
  ],
  "terminy": [

@@ -1,7 +1,77 @@
 {
  "verze": 1,
- "aktualizovano": "2026-12-16T07:04:12+01:00",
+ "aktualizovano": "2026-12-17T06:59:48+01:00",
  "zpravy": [
+  {
+   "id": "2026-12-17-zvanovice-smisene-zbozi-hlodavci",
+   "datum": "2026-12-16",
+   "zdroj": "SZPI",
+   "stitek": "Z praxe",
+   "titulek": "Středočeský kraj: inspekce zavřela prodejnu smíšeného zboží, našla trus hlodavců",
+   "kratky": "Středočeský kraj: prodejna zavřená kvůli hlodavcům a špíně",
+   "rada": "I malá prodejna potřebuje plán úklidu včetně míst pod regály a za nimi; právě tam se trus hlodavců objeví nejdřív.",
+   "url": "https://www.potravinynapranyri.cz/WDetail.aspx?id=81766&lang=cs&design=default&archive=actual&listtype=tiles"
+  },
+  {
+   "id": "2026-12-17-tamda-soba-nudle-hakubaku-horcice",
+   "datum": "2026-12-16",
+   "zdroj": "Tamda Foods",
+   "stitek": "Varování",
+   "titulek": "Stahují se soba nudle Hakubaku 270 g, na obalu chybí alergen hořčice",
+   "kratky": "Soba nudle Hakubaku se stahují, obal neuvádí hořčici",
+   "rada": "Vaříte-li asijská jídla, ověřte šarži nudlí ve skladu; hořčice patří mezi 14 alergenů, které musíte hostům uvádět, a chyba dodavatele se přenese i do vašeho jídelníčku.",
+   "url": "https://www.kupi.cz/magazin/clanek/50981-stazeni-z-prodeje-slanina-filety-prosinec-2026"
+  },
+  {
+   "id": "2026-12-17-sapa-dodavka-926-kg-bez-dokladu",
+   "datum": "2026-12-16",
+   "zdroj": "Státní veterinární správa",
+   "stitek": "Z praxe",
+   "titulek": "Praha: veterináři a policie zadrželi 926 kg vepřového masa a vnitřností bez dokladů",
+   "kratky": "Praha: 926 kg vepřového bez dokladů skončilo v likvidaci",
+   "rada": "Maso bez dokladu o původu a bez označení nepřebírejte ani za výhodnou cenu; dodací list a identifikační značka výrobce patří ke kontrole při příjmu zboží.",
+   "url": "https://svs.gov.cz/inspektori-svs-pri-spolecne-kontrole-s-policii-v-trznici-sapa-zadrzeli-temer-tunu-nevyhovujicich-potravin/"
+  },
+  {
+   "id": "2026-12-17-praha-stodulky-zamestnanecka-jidelna-hmyz",
+   "datum": "2026-12-16",
+   "zdroj": "SZPI",
+   "stitek": "Z praxe",
+   "titulek": "Zaměstnanecká jídelna v Praze 13: inspekce zavřela kuchyň a sklad kvůli hmyzu",
+   "kratky": "Praha 13: kuchyň zaměstnanecké jídelny zavřená kvůli hmyzu",
+   "rada": "Kontrola škůdců nejsou jen nástrahy na myši: do plánu a záznamů patří i lapače hmyzu, kontrola přijímaného zboží a úklid pod zařízením.",
+   "url": "https://www.potravinynapranyri.cz/WDetail.aspx?id=81765&lang=cs&design=default&archive=actual&listtype=tiles"
+  },
+  {
+   "id": "2026-12-17-penny-reznikuv-talir-moravske-uzene-malo-masa",
+   "datum": "2026-12-16",
+   "zdroj": "SZPI",
+   "stitek": "Z praxe",
+   "titulek": "Penny: Moravské uzené Řezníkův talíř mělo podstatně méně masa, než uváděl obal",
+   "kratky": "Penny: v Moravském uzeném bylo méně masa, než sliboval obal",
+   "rada": "U uzenin si hlídejte podíl masa ve specifikaci dodavatele; pokud ho uvádíte v nabídce, za správnost údaje vůči hostům odpovídáte vy.",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202436"
+  },
+  {
+   "id": "2026-12-17-marianske-lazne-restaurace-levada-hlodavci",
+   "datum": "2026-12-15",
+   "zdroj": "SZPI",
+   "stitek": "Z praxe",
+   "titulek": "Restaurace v Mariánských Lázních zavřená: hlodavci poškodili i potraviny",
+   "kratky": "Mariánské Lázně: zavřená restaurace, hlodavci byli i u jídla",
+   "rada": "Deratizace nestačí, když mají škůdci kudy dovnitř: pravidelně kontrolujte spáry, prostupy a těsnění dveří a suroviny skladujte v uzavřených nádobách.",
+   "url": "https://www.potravinynapranyri.cz/WDetail.aspx?id=81764&lang=cs&design=default&archive=actual&listtype=tiles"
+  },
+  {
+   "id": "2026-12-17-jedla-soda-bio-nebio-praci-prasek",
+   "datum": "2026-12-15",
+   "zdroj": "ÚVZ SR",
+   "stitek": "Varování",
+   "titulek": "Stahuje se jedlá soda bio nebio 250 g, voněla po pracím prášku",
+   "kratky": "Jedlá soda bio nebio se stahuje, voněla po pracím prášku",
+   "rada": "Sodu používáte do těsta i na změkčení luštěnin: zkontrolujte šarži ve skladu a surovinu s cizím pachem vyřaďte, označte a nevracejte do výroby.",
+   "url": "https://www.teraz.sk/slovensko/uvz-upozornuje-na-nevyhovujuci-vyrob/1015783-clanok.html"
+  },
   {
    "id": "2026-12-16-vlhlavy-ptaci-chripka-h5n1-malochov",
    "datum": "2026-12-15",
@@ -61,6 +131,16 @@
    "kratky": "EET 2.0: přihlášení přes datovou schránku zase funguje",
    "rada": "Kdo přihlášku k EET 2.0 kvůli výpadku odložil, může ji dokončit; povinnost evidovat tržby začíná 1. ledna 2027.",
    "url": "https://eet.gov.cz/cs/informacni-servis"
+  },
+  {
+   "id": "2026-12-17-hygpraha-desatero-vanocni-trhy",
+   "datum": "2026-12-11",
+   "zdroj": "Hygienická stanice hl. m. Prahy",
+   "stitek": "Oznámení",
+   "titulek": "Čeho si hosté na vánočních trzích mají všímat: pražská hygiena vydala desatero",
+   "kratky": "Vánoční trhy: hygiena radí hostům, čeho si u stánku všímat",
+   "rada": "Berte desatero jako kontrolní seznam pro svůj stánek: horký výdej, zakryté jídlo, kleště a někdo jiný na peníze než na jídlo.",
+   "url": "https://www.hygpraha.cz/desatero-bezpecne-navstevy-vanocnich-trhu/"
   },
   {
    "id": "2026-12-14-velke-hamry-obchod-skudci-thajska-ryze",
@@ -195,7 +275,7 @@
   {
    "id": "2026-12-11-globus-cedar-jeden-tag-stazeni",
    "datum": "2026-12-08",
-   "zdroj": "Globus",
+   "zdroj": "Globus, Deník.cz, TN.cz",
    "stitek": "Varování",
    "titulek": "Globus stahuje strouhaný čedar Jeden Tag 200 g s trvanlivostí do 21. 2. 2027",
    "kratky": "Globus stahuje strouhaný čedar Jeden Tag 200 g",
@@ -285,7 +365,7 @@
   {
    "id": "2026-12-07-skolni-vyhlaska-247-2026-ve-sbirce",
    "datum": "2026-12-04",
-   "zdroj": "Sbírka zákonů",
+   "zdroj": "Sbírka zákonů – MŠMT v dohodě s MZd",
    "stitek": "Legislativa",
    "titulek": "Nová vyhláška o školním stravování vyšla ve Sbírce, platí od 1. září 2027",
    "kratky": "Školní vyhláška 247/2026 Sb. vyšla, platí od 1. 9. 2027",
@@ -321,86 +401,6 @@
    "kratky": "Další falšovaný med Zlatý úl, tentokrát z Kauflandu v Olomouci",
    "rada": "Med od velkoobchodních dodavatelů ověřujte u spolehlivých zdrojů a stažené šarže vyřaďte ze skladu.",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202433&lang=cs&design=default&archive=actual&listtype=tiles"
-  },
-  {
-   "id": "2026-12-08-karlovy-vary-restaurace-diana-uzavrena-hlodavci",
-   "datum": "2026-12-03",
-   "zdroj": "SZPI / Potraviny na pranýři",
-   "stitek": "Z praxe",
-   "titulek": "Restaurace v Karlových Varech uzavřena: trus hlodavců, plísně a špinavé lednice",
-   "kratky": "Karlovy Vary: inspekce zavřela restauraci kvůli hlodavcům",
-   "rada": "Ochrana proti škůdcům a plán sanitace jsou základ HACCP: pravidelná deratizace s evidencí, utěsněné vstupy a čisté chladicí zařízení uzavření provozu předejdou.",
-   "url": "https://www.potravinynapranyri.cz/WDetail.aspx?id=81758&lang=cs&design=default&archive=actual&listtype=tiles"
-  },
-  {
-   "id": "2026-12-08-hradec-nad-moravici-kebab-prepaleny-olej",
-   "datum": "2026-12-03",
-   "zdroj": "SZPI / Potraviny na pranýři",
-   "stitek": "Z praxe",
-   "titulek": "Rychlé občerstvení v Hradci nad Moravicí smažilo v přepáleném oleji",
-   "kratky": "Hradec nad Moravicí: přepálený fritovací olej v bistru",
-   "rada": "Fritovací olej patří mezi kritické body: kontrolujte jeho stav testerem nebo smyslově, měňte ho včas a výměny zapisujte.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202410&lang=cs&design=default&archive=actual&listtype=tiles"
-  },
-  {
-   "id": "2026-12-04-pausalni-dan-2027-eet-off-terminy",
-   "datum": "2026-12-03",
-   "zdroj": "Finanční správa",
-   "stitek": "Legislativa",
-   "titulek": "Paušální daň 2027: EET OFF za příplatek 1 400 Kč, přihláška do 11. ledna",
-   "kratky": "EET OFF pro paušalisty: přihlásit se do 11. 1. 2027",
-   "rada": "Malí provozovatelé stánků, food trucků a bister na paušálu si musí do 11. ledna spočítat, zda se jim víc vyplatí EET OFF, nebo evidence tržeb v EET 2.0 – a podle toho nastavit pokladnu.",
-   "url": "https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off"
-  },
-  {
-   "id": "2026-12-07-eet-stare-pokladny-vymena",
-   "datum": "2026-12-02",
-   "zdroj": "Seznam Zprávy",
-   "stitek": "Oznámení",
-   "titulek": "EET 2.0: některé starší pokladny z první EET nepůjde aktualizovat a bude nutná výměna",
-   "kratky": "Starší pokladny z první EET nemusí EET 2.0 zvládnout",
-   "rada": "Ověřte si u dodavatele pokladny ještě v prosinci, že váš systém i platební terminál podporují EET 2.0 od 1. 1. 2027, a případnou výměnu nenechávejte na poslední týden.",
-   "url": "https://www.seznamzpravy.cz/clanek/321695"
-  },
-  {
-   "id": "2026-12-03-mimoradne-kontroly-drubez-vejce-dovoz-salmonela",
-   "datum": "2026-12-02",
-   "zdroj": "Ministerstvo zemědělství / SVS a SZPI",
-   "stitek": "Varování",
-   "titulek": "Stát spustil mimořádné kontroly dovozové drůbeže a vajec, i v restauracích a jídelnách",
-   "kratky": "Mimořádné kontroly drůbeže a vajec z dovozu míří i do gastra",
-   "rada": "Kontrola může přijít i do kuchyně: mějte u drůbeže a vajec doložitelný původ a dodavatele, dodržujte oddělení syrového masa od hotových pokrmů a tepelné opracování jako kritický kontrolní bod.",
-   "url": "https://bezpecnostpotravin.cz/dnes-zacaly-mimoradne-kontroly-vajec-a-drubeziho-masa-z-dovozu/"
-  },
-  {
-   "id": "2026-12-03-medy-makro-tesco-jip-nebyly-med",
-   "datum": "2026-12-02",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Varování",
-   "titulek": "Další čtyři „medy“ z Makra, Tesca a JIP nebyly med, inspekce v nich našla cizí enzym",
-   "kratky": "Čtyři další medy z Makra, Tesca a JIP nebyly med",
-   "rada": "Při příjmu medu (i do kuchyně a cukrárny) chtějte doklad o původu a kupujte od prověřených dodavatelů – falšovaný med je klamání a ohrožuje vaši dobrou pověst.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202425"
-  },
-  {
-   "id": "2026-12-03-lidl-uzena-husi-kachni-prsa-deluxe-salmonela",
-   "datum": "2026-12-02",
-   "zdroj": "Lidl Česká republika",
-   "stitek": "Varování",
-   "titulek": "Lidl stahuje uzená husí a kachní prsa Deluxe kvůli možné salmonele",
-   "kratky": "Uzená husí a kachní prsa Deluxe z Lidlu mohou obsahovat salmonelu",
-   "rada": "Uzené maso z drůbeže podávané studené (předkrmy, rauty, chlebíčky) nemá krok, který by salmonelu zničil – zkontrolujte zásoby a u nakupovaných hotových výrobků sledujte hlášení o stažení.",
-   "url": "https://www.lidl.cz/static/assets/Public-recall-Deluxe-uzena-kachni-husi-prsa-2598884.pdf"
-  },
-  {
-   "id": "2026-12-03-jidelny-nizkoteplotni-peceni-pres-noc",
-   "datum": "2026-12-02",
-   "zdroj": "Jídelny.cz",
-   "stitek": "Z praxe",
-   "titulek": "Nízkoteplotní pečení přes noc v jídelně: teplota v jádře, rychlé zchlazení a záznamy jako CCP",
-   "kratky": "Pečení přes noc v jídelně: hlídat jádro, zchlazení a záznamy",
-   "rada": "Každá nízkoteplotní metoda potřebuje v HACCP vlastní analýzu nebezpečí a kritický bod: teplotu v jádře, zapsaný záznam a předem daný postup při výpadku proudu, jinak se surovina vyřadí.",
-   "url": "https://jidelny.cz/nebojte-se-varit-pres-noc-velky-pruvodce-nizkoteplotnim-varenim-ve-skolnich-jidelnach-dil-1/"
   }
  ],
  "terminy": [

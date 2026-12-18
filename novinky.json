@@ -1,7 +1,47 @@
 {
  "verze": 1,
- "aktualizovano": "2026-12-17T06:59:48+01:00",
+ "aktualizovano": "2026-12-18T07:10:29+01:00",
  "zpravy": [
+  {
+   "id": "2026-12-18-penny-tesco-kureci-rizky-salmonela",
+   "datum": "2026-12-17",
+   "zdroj": "SZPI",
+   "stitek": "Varování",
+   "titulek": "Salmonela v kuřecích řízcích z Penny v Prostějově a z Tesca ve Skutči",
+   "kratky": "Salmonela v kuřecích řízcích z Penny a Tesca",
+   "rada": "Syrovou drůbež berte jako rizikovou surovinu: oddělené skladování a prkénka, tepelné opracování v jádře a pamatujte, že mražení salmonelu nezničí.",
+   "url": "https://www.denik.cz/cesko/szpo-salmonela-kureci-maso-penny-tesco-polsko-ukrajina/"
+  },
+  {
+   "id": "2026-12-18-khs-liberec-socialni-sluzby-zloutenka-legionely",
+   "datum": "2026-12-16",
+   "zdroj": "KHS Libereckého kraje",
+   "stitek": "Z praxe",
+   "titulek": "Hygienici varují sociální služby: kontakt se žloutenkou může kuchaře vyřadit až na 50 dní",
+   "kratky": "Žloutenka může kuchaře vyřadit z práce až na 50 dní",
+   "rada": "Zařízení s vlastní kuchyní by mělo mít plán záskoku za kuchaře v karanténě a pravidelně proplachovat a kontrolovat rozvody teplé vody.",
+   "url": "https://www.khslbc.cz/content/files/tiskove-zpravy/2026_TZ/TZ-26_Kulaty%20stul.pdf"
+  },
+  {
+   "id": "2026-12-18-dobruska-voda-nepitna-tyden",
+   "datum": "2026-12-16",
+   "zdroj": "KHS Královéhradeckého kraje, Aqua Servis",
+   "stitek": "Z praxe",
+   "titulek": "Dobruška: tisíce lidí byly téměř týden bez pitné vody, nesměla se ani na vaření",
+   "kratky": "Dobruška téměř týden bez pitné vody, nesměla se ani na vaření",
+   "rada": "Mějte v provozním řádu postup pro výpadek pitné vody: balená voda, omezené menu, jednorázové nádobí a záznam o přijatých opatřeních.",
+   "url": "https://nasregion.cz/voda-v-dobrusce-je-opet-pitna-zakaz-trval-vice-nez-tyden-478275/"
+  },
+  {
+   "id": "2026-12-18-artrolex-forte-diklofenak-fenylbutazon",
+   "datum": "2026-12-16",
+   "zdroj": "SZPI",
+   "stitek": "Varování",
+   "titulek": "Doplněk stravy Artrolex forte obsahoval léčiva, inspekce zakázala jeho prodej",
+   "kratky": "Doplněk Artrolex forte obsahoval léčiva, prodej zakázán",
+   "rada": "Kdo prodává doplňky stravy, odpovídá i za jejich složení – u zboží z mimoevropských zemí si vyžádejte rozbory a dokumentaci od dodavatele.",
+   "url": "https://www.e15.cz/domaci/tvaril-se-jako-ciste-prirodni-doplnek-rozbor-odhalil-latky-ktere-mohou-vazne-ublizit-1438178"
+  },
   {
    "id": "2026-12-17-zvanovice-smisene-zbozi-hlodavci",
    "datum": "2026-12-16",
@@ -51,6 +91,16 @@
    "kratky": "Penny: v Moravském uzeném bylo méně masa, než sliboval obal",
    "rada": "U uzenin si hlídejte podíl masa ve specifikaci dodavatele; pokud ho uvádíte v nabídce, za správnost údaje vůči hostům odpovídáte vy.",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202436"
+  },
+  {
+   "id": "2026-12-18-rasff-w51-namel-mouka-listerie-slanina",
+   "datum": "2026-12-15",
+   "zdroj": "RASFF",
+   "stitek": "Varování",
+   "titulek": "RASFF: námel v žitné mouce a listerie ve slanině ze Slovenska, lepek v tyčinkách",
+   "kratky": "RASFF: námel v mouce a listerie ve slanině ze Slovenska",
+   "rada": "U mouky, uzenin a omáček od zahraničních dodavatelů si evidujte šarže a dodací listy, abyste při stažení hned věděli, co vyřadit.",
+   "url": "https://rasff.fruit-risk.com/week/2026-W51.html"
   },
   {
    "id": "2026-12-17-marianske-lazne-restaurace-levada-hlodavci",
@@ -181,6 +231,16 @@
    "kratky": "Action: falšovaný med BEE'S FLOWER HONEY",
    "rada": "U medu kupovaného pro kuchyni nebo snídaně se vyplatí ověřit dodavatele – falšované medy se v řetězcích objevují opakovaně.",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202398"
+  },
+  {
+   "id": "2026-12-18-hshmp-skolni-jidelny-vejce-salmonela-doporuceni",
+   "datum": "2026-12-10",
+   "zdroj": "Jídelny.cz",
+   "stitek": "Z praxe",
+   "titulek": "Pražská hygiena radí školním jídelnám, jak bezpečně pracovat s vejci",
+   "kratky": "Hygiena radí jídelnám: vejce po datu ne, ohřev 80 °C",
+   "rada": "Zahrňte práci s vejci do analýzy nebezpečí HACCP, měřte teplotu v jádře vpichovým teploměrem a výsledek zapisujte.",
+   "url": "https://jidelny.cz/salmonela-ve-skolni-jidelne-co-si-z-prazskeho-pripadu-odnest-do-praxe/"
   },
   {
    "id": "2026-12-14-praha-hygiena-listopad-140-kontrol-155-tisic",
@@ -341,83 +401,23 @@
    "kratky": "Jižní Morava: 527 případů žloutenky, šíření se zpomalilo",
    "rada": "Stánky a kuchyně musí mít funkční umyvadlo s teplou vodou a mýdlem; zaměstnanci s průjmem nebo žloutenkou v rodině nesmí k potravinám a očkování personálu je nejlepší prevence.",
    "url": "https://breclavsky.denik.cz/zpravy-region/zloutenka-jih-moravy-pred-vanocem-apel-hygiena/"
-  },
-  {
-   "id": "2026-12-09-hrochuv-tynec-vecerka-mysi-plisen-chladnicky",
-   "datum": "2026-12-07",
-   "zdroj": "SZPI",
-   "stitek": "Z praxe",
-   "titulek": "Chrudimsko: inspekce zavřela večerku s plesnivými chladničkami a myším trusem",
-   "kratky": "Chrudimsko: zavřená večerka, plesnivé chladničky i potraviny",
-   "rada": "Chladničky patří do sanitačního plánu stejně jako podlahy; plíseň v chladicím zařízení je pro inspekci jasný důvod k zásahu.",
-   "url": "https://www.potravinynapranyri.cz/WDetail.aspx?id=81760&lang=en&design=default&archive=actual&listtype=tiles"
-  },
-  {
-   "id": "2026-12-08-tisice-prodejna-potravin-uzavrena-hlodavci",
-   "datum": "2026-12-04",
-   "zdroj": "SZPI / Potraviny na pranýři",
-   "stitek": "Z praxe",
-   "titulek": "Prodejna potravin na Mělnicku uzavřena: trus a mrtví hlodavci, plíseň v chlazení",
-   "kratky": "Mělnicko: inspekce zavřela prodejnu potravin kvůli hlodavcům",
-   "rada": "Nález mrtvých hlodavců znamená selhání monitoringu škůdců; nástrahy je třeba pravidelně kontrolovat a výsledky zapisovat.",
-   "url": "https://www.potravinynapranyri.cz/WDetail.aspx?id=81759&lang=cs&design=default&archive=actual&listtype=tiles"
-  },
-  {
-   "id": "2026-12-07-skolni-vyhlaska-247-2026-ve-sbirce",
-   "datum": "2026-12-04",
-   "zdroj": "Sbírka zákonů – MŠMT v dohodě s MZd",
-   "stitek": "Legislativa",
-   "titulek": "Nová vyhláška o školním stravování vyšla ve Sbírce, platí od 1. září 2027",
-   "kratky": "Školní vyhláška 247/2026 Sb. vyšla, platí od 1. 9. 2027",
-   "rada": "Školní jídelny mají do září 2027 přepracovat receptury a nákup (instantní polévky, bujóny, palmový tuk, uzeniny v MŠ) a nastavit archivaci jídelních lístků a dokladů o použitých potravinách, které nahradí výpočet spotřebního koše.",
-   "url": "https://www.epravo.cz/top/zakony/sbirka-zakonu/sb/2026/247"
-  },
-  {
-   "id": "2026-12-07-mzd-priority-kontrol-hygieniku-2027",
-   "datum": "2026-12-04",
-   "zdroj": "Ministerstvo zdravotnictví",
-   "stitek": "Z praxe",
-   "titulek": "Hygienici v roce 2027 zkontrolují kuchyně nemocnic, sociálních služeb a menz, sůl i obaly",
-   "kratky": "Priority hygieniků 2027: ústavní kuchyně, sůl, diety a PFAS v obalech",
-   "rada": "Provozovatelé institucionálního stravování by si měli už teď ověřit receptury a záznamy o solení, dokumentaci dietních pokrmů a prohlášení o shodě u obalů a papírových materiálů, protože právě na to se příští rok zaměří kontroly.",
-   "url": "https://mzd.gov.cz/?p=229504"
-  },
-  {
-   "id": "2026-12-09-nemecko-bvl-skorice-olovo-rtut",
-   "datum": "2026-12-03",
-   "zdroj": "BVL",
-   "stitek": "Varování",
-   "titulek": "Německo: mletá skořice často s olovem a rtutí nad limitem, upozorňuje úřad BVL",
-   "kratky": "Německý úřad: mletá skořice často s těžkými kovy nad limit",
-   "rada": "Pekárny a cukrárny by měly koření kupovat od prověřených dodavatelů s doloženými rozbory, protože koření je častým cílem falšování.",
-   "url": "https://www.apotheke-adhoc.de/nachrichten/detail/panorama/zimt-blei-chrom-und-quecksilber-in-bedenklichen-mengen/"
-  },
-  {
-   "id": "2026-12-08-kaufland-olomouc-med-zlaty-ul-xxl-amylaza",
-   "datum": "2026-12-03",
-   "zdroj": "SZPI / Potraviny na pranýři",
-   "stitek": "Varování",
-   "titulek": "Kaufland Olomouc: další šarže medu Zlatý úl XXL nebyla med",
-   "kratky": "Další falšovaný med Zlatý úl, tentokrát z Kauflandu v Olomouci",
-   "rada": "Med od velkoobchodních dodavatelů ověřujte u spolehlivých zdrojů a stažené šarže vyřaďte ze skladu.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202433&lang=cs&design=default&archive=actual&listtype=tiles"
   }
  ],
  "terminy": [
   {
    "datum": "2027-01-01",
    "nazev": "Start EET 2.0",
-   "popis": "Povinná evidence tržeb pro gastro i prodejce, účtenka jen na žádost zákazníka."
+   "popis": "Povinná evidence tržeb podle zákona 180/2026 Sb., účtenka jen na žádost."
   },
   {
    "datum": "2027-01-01",
-   "nazev": "DPH 12 % na nealko v gastru",
-   "popis": "Nealko nápoje ve stravovacích službách za 12 %, spropitné do 7 % tržeb bez daně."
+   "nazev": "DPH 12 % na nealko",
+   "popis": "Nižší DPH na nealko v restauracích, spropitné do 7 % tržeb bez daně."
   },
   {
-   "datum": "2027-02-12",
-   "nazev": "Vlastní nádoba zákazníka",
-   "popis": "Prodej jídla a nápojů s sebou musí umožnit plnění do vlastní nádoby zákazníka."
+   "datum": "2027-09-01",
+   "nazev": "Nový spotřební koš",
+   "popis": "Nová pravidla pro školní jídelny."
   }
  ]
 }

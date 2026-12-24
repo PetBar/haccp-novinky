@@ -1,7 +1,17 @@
 {
  "verze": 1,
- "aktualizovano": "2026-12-23T07:03:57+01:00",
+ "aktualizovano": "2026-12-24T07:01:42+01:00",
  "zpravy": [
+  {
+   "id": "2026-12-24-penny-kureci-rizky-polsko-salmonella-newport-16-tun",
+   "datum": "2026-12-23",
+   "zdroj": "SVS",
+   "stitek": "Varování",
+   "titulek": "Salmonela v polských kuřecích řízcích z Penny: šarže 249, skoro 16 tun už bylo v prodeji",
+   "kratky": "Penny: salmonela v kuřecích řízcích, šarže 249, cca 16 tun",
+   "rada": "Kdo nakupuje drůbež v maloobchodě, ať si dnes zkontroluje šarži 249 a vždy počítá se salmonelou: oddělené prkno a nože, žádné oplachování syrového masa a propečení v jádru nad 70 °C (kritický bod tepelné úpravy).",
+   "url": "https://press.news/cs/article/295553-kureci-maso-prodavane-v-penny-obsahovalo-salmonely"
+  },
   {
    "id": "2026-12-23-konec-prechodneho-obdobi-vyhlasky-376-377-2025",
    "datum": "2026-12-23",
@@ -391,16 +401,6 @@
    "kratky": "EU: salmonela z vajec vede, úmrtí po jídle +55 %",
    "rada": "Vejce, hotové pokrmy a hovězí jsou kritické body: pasterovaná vejce do studených omáček, rychlé zchlazení a důsledné propečení patří do každého HACCP plánu.",
    "url": "https://www.ecdc.europa.eu/en/publications-data/european-union-one-health-2025-zoonoses-report"
-  },
-  {
-   "id": "2026-12-11-eet-zkusebni-provoz-druha-polovina-prosince",
-   "datum": "2026-12-10",
-   "zdroj": "Podnikatel.cz",
-   "stitek": "Legislativa",
-   "titulek": "EET 2.0: pokladny půjde vyzkoušet už ve druhé polovině prosince",
-   "kratky": "Zkušební provoz EET 2.0 začne už v prosinci",
-   "rada": "Kdo má pokladnu nebo aplikaci připravenou, může ji ještě před Vánoci otestovat naostro včetně storna a výpadku připojení a obsluhu proškolit v klidu mimo lednový provoz.",
-   "url": "https://www.podnikatel.cz/clanky/dulezita-novinka-zkusebni-provoz-eet-2-0-odstartuje-uz-v-druhe-polovine-prosince/"
   }
  ],
  "terminy": [

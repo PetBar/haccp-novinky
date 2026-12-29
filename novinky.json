@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "aktualizovano": "2026-12-28T07:06:32+01:00",
+ "aktualizovano": "2026-12-29T07:08:28+01:00",
  "zpravy": [
   {
    "id": "2026-12-28-eet-registrace-odkladani-nejasnosti-poukazy",
@@ -61,6 +61,26 @@
    "kratky": "Salmonela v kuřecích paličkách z Lidlu, inspekce chystá pokutu",
    "rada": "U drůbeže z dovozu počítejte se salmonelou: oddělené prkno a nože, mytí rukou po syrovém mase a propečení na 75 °C v jádře jsou kritické body, které žádná dodavatelská šarže nenahradí.",
    "url": "https://www.szpi.gov.cz/docDetail.aspx?docid=3914169&docType=ART&nid=13461"
+  },
+  {
+   "id": "2026-12-29-norsko-mrazene-brusinky-norovirus-200-hotely",
+   "datum": "2026-12-21",
+   "zdroj": "Food Safety News",
+   "stitek": "Varování",
+   "titulek": "Norsko: mražené brusinky v hotelech a jídelnách nakazily norovirem asi 200 lidí",
+   "kratky": "Norsko: norovirus z mražených brusinek, asi 200 nemocných",
+   "rada": "Mražené bobulovité ovoce je známý nosič noroviru a hepatitidy A: do dezertů a omáček bez tepelné úpravy ho dávejte jen po povaření (aspoň 2 minuty varu), jinak ho v HACCP veďte jako riziko.",
+   "url": "https://www.foodsafetynews.com/2026/12/imported-berries-sicken-hundreds-in-norway/"
+  },
+  {
+   "id": "2026-12-29-irsko-velkoobchod-maso-prodluzovani-data-pokuta-50-tisic-eur",
+   "datum": "2026-12-21",
+   "zdroj": "Agriland",
+   "stitek": "Z praxe",
+   "titulek": "Irsko: velkoobchod s masem pro restaurace a nemocnice přepisoval data, pokuta 50 tisíc eur",
+   "kratky": "Irsko: dodavatel masa přepisoval data, pokuta 50 tisíc eur",
+   "rada": "Datum použitelnosti se nesmí přeznačovat ani „zachraňovat“ zpracováním na mleté maso; vrácené a prošlé maso patří do vedlejších produktů a i odběratel by měl u dodavatele kontrolovat etikety a teplotu při příjmu.",
+   "url": "https://www.agriland.ie/farming-news/galway-meat-wholesaler-fined-e50000-following-joint-fsai-investigation/"
   },
   {
    "id": "2026-12-22-svs-kontroly-vanocnich-kapru-2250-mist",
@@ -381,43 +401,23 @@
    "kratky": "Velké Hamry: škůdci v thajské rýži",
    "rada": "Velká balení rýže a luštěnin skladujte v uzavíratelných nádobách a při příjmu i výdeji kontrolujte, zda v nich nejsou larvy a pavučinky.",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202363"
-  },
-  {
-   "id": "2026-12-14-litomerice-obchod-skudci-ryze-kroupy-caj",
-   "datum": "2026-12-11",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Z praxe",
-   "titulek": "Obchod v Litoměřicích: živí škůdci v rýži, kroupách i čaji, kroupy po datu",
-   "kratky": "Litoměřice: škůdci v rýži, kroupách i čaji",
-   "rada": "Suché zásoby se musí pravidelně kontrolovat na škůdce a data; jeden napadený pytel stačí, aby se hmyz rozšířil po celém skladu.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202456"
-  },
-  {
-   "id": "2026-12-14-gyros-hranolky-neuvedeny-lepek-soja",
-   "datum": "2026-12-11",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Z praxe",
-   "titulek": "Gyros s hranolky: inspekce našla lepek a sóju, které chyběly v alergenech",
-   "kratky": "Gyros: neuvedený lepek a sója v alergenech",
-   "rada": "Alergeny se musí uvádět podle skutečné receptury včetně kořenících směsí a marinád – u gyrosu se lepek a sója skrývají často právě v nich.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202448"
   }
  ],
  "terminy": [
   {
    "datum": "2027-01-01",
    "nazev": "Start EET 2.0",
-   "popis": "Povinná evidence tržeb podle zákona 180/2026 Sb., účtenka jen na žádost."
+   "popis": "Povinná evidence tržeb včetně karet a QR plateb; leden je zkušební měsíc bez pokut."
   },
   {
    "datum": "2027-01-01",
    "nazev": "DPH 12 % na nealko v gastru",
-   "popis": "Nealko nápoje podávané ve stravovací službě za 12 %, spropitné do 7 % tržeb bez daně."
+   "popis": "Nealkoholické nápoje podávané v restauracích přechází na sníženou sazbu 12 %."
   },
   {
    "datum": "2027-02-12",
-   "nazev": "PPWR: vlastní nádoba hosta",
-   "popis": "Provozy s jídlem a pitím s sebou musí plnit zákazníkům jejich vlastní nádoby."
+   "nazev": "Vlastní nádoba zákazníka",
+   "popis": "Podle nařízení PPWR musí provozovny umožnit zákazníkům jídlo s sebou do vlastní nádoby."
   }
  ]
 }

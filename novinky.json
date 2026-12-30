@@ -1,7 +1,17 @@
 {
  "verze": 1,
- "aktualizovano": "2026-12-29T07:08:28+01:00",
+ "aktualizovano": "2026-12-30T07:03:11+01:00",
  "zpravy": [
+  {
+   "id": "2026-12-30-lidl-zlin-limetky-pesticidy",
+   "datum": "2026-12-28",
+   "zdroj": "SZPI, podle Letáko.cz",
+   "stitek": "Varování",
+   "titulek": "Lidl ve Zlíně: limetky z Brazílie měly dva pesticidy nad limitem",
+   "kratky": "Limetky z Lidlu ve Zlíně: dva pesticidy nad limitem",
+   "rada": "Citrusy do nápojů a na ozdobu se často používají i se slupkou: před použitím je důkladně omyjte a u dodavatele si držte doklady o původu a šarži pro případ stahování.",
+   "url": "https://www.letako.cz/magazin/v-limetkach-z-lidlu-nasli-inspektori-dva-pesticidy-nad-limitem-vzorek-odebrali-uz-v-zari-2ff84"
+  },
   {
    "id": "2026-12-28-eet-registrace-odkladani-nejasnosti-poukazy",
    "datum": "2026-12-27",
@@ -391,16 +401,6 @@
    "kratky": "Vánoční trhy: hygiena radí hostům, čeho si u stánku všímat",
    "rada": "Berte desatero jako kontrolní seznam pro svůj stánek: horký výdej, zakryté jídlo, kleště a někdo jiný na peníze než na jídlo.",
    "url": "https://www.hygpraha.cz/desatero-bezpecne-navstevy-vanocnich-trhu/"
-  },
-  {
-   "id": "2026-12-14-velke-hamry-obchod-skudci-thajska-ryze",
-   "datum": "2026-12-11",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Z praxe",
-   "titulek": "Obchod ve Velkých Hamrech: thajská rýže napadená škůdci",
-   "kratky": "Velké Hamry: škůdci v thajské rýži",
-   "rada": "Velká balení rýže a luštěnin skladujte v uzavíratelných nádobách a při příjmu i výdeji kontrolujte, zda v nich nejsou larvy a pavučinky.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202363"
   }
  ],
  "terminy": [

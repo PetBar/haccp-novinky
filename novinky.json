@@ -1,7 +1,37 @@
 {
  "verze": 1,
- "aktualizovano": "2026-12-30T07:03:11+01:00",
+ "aktualizovano": "2026-12-31T07:03:56+01:00",
  "zpravy": [
+  {
+   "id": "2026-12-31-albert-salmonela-tri-sarze-rumunsko-madarsko",
+   "datum": "2026-12-30",
+   "zdroj": "SZPI",
+   "stitek": "Varování",
+   "titulek": "Salmonela ve třech šaržích kuřecího a krůtího masa z Albertu",
+   "kratky": "Albert: salmonela ve třech šaržích drůbežího masa",
+   "rada": "Drůbež od zahraničních dodavatelů berte jako rizikovou surovinu: při příjmu kontrolujte teplotu a šarži, skladujte ji odděleně a tepelně opracujte v celé hmotě alespoň na 75 °C.",
+   "url": "https://www.szpi.gov.cz/docDetail.aspx?docid=3914895&docType=ART&nid=13461"
+  },
+  {
+   "id": "2026-12-31-szpi-mimoradne-kontroly-drubez-tretina-vzorku-salmonela",
+   "datum": "2026-12-29",
+   "zdroj": "SZPI",
+   "stitek": "Varování",
+   "titulek": "Mimořádné kontroly drůbeže: salmonela ve třetině vyhodnocených vzorků masa",
+   "kratky": "Salmonela ve třetině vzorků drůbeže z mimořádných kontrol",
+   "rada": "Salmonelu v syrové drůbeži je nutné předpokládat: oddělená prkénka a nože pro syrové maso, rozmrazování v lednici na spodní polici a důkladné propečení jsou kritické body, které musí kuchyně dodržet vždy.",
+   "url": "https://www.irozhlas.cz/zpravy-domov/salmonelu-v-mase-smysly-nepoznate-dulezite-je-i-jak-vypada-cesta-z-obchodu-do_2612282000_bod"
+  },
+  {
+   "id": "2026-12-31-rasff-w52-w53-cesko-18-hlaseni-salmonela-drubez",
+   "datum": "2026-12-28",
+   "zdroj": "RASFF",
+   "stitek": "Varování",
+   "titulek": "RASFF: Česko za týden nahlásilo 18 nálezů salmonely v dovážené drůbeži",
+   "kratky": "RASFF: 18 českých hlášení salmonely v drůbeži za týden",
+   "rada": "U chlazené i mražené drůbeže si zapisujte dodavatele, zemi původu a šarži, abyste při dalším stahování hned věděli, co vyřadit.",
+   "url": "https://rasff.fruit-risk.com/week/2026-W52.html"
+  },
   {
    "id": "2026-12-30-lidl-zlin-limetky-pesticidy",
    "datum": "2026-12-28",
@@ -71,6 +101,16 @@
    "kratky": "Salmonela v kuřecích paličkách z Lidlu, inspekce chystá pokutu",
    "rada": "U drůbeže z dovozu počítejte se salmonelou: oddělené prkno a nože, mytí rukou po syrovém mase a propečení na 75 °C v jádře jsou kritické body, které žádná dodavatelská šarže nenahradí.",
    "url": "https://www.szpi.gov.cz/docDetail.aspx?docid=3914169&docType=ART&nid=13461"
+  },
+  {
+   "id": "2026-12-31-brno-kralovo-pole-klub-garaze-hlodavci-uzavren",
+   "datum": "2026-12-21",
+   "zdroj": "Brněnský deník",
+   "stitek": "Z praxe",
+   "titulek": "Hudební klub v Brně-Králově Poli: inspekce provoz zcela uzavřela kvůli hlodavcům",
+   "kratky": "Klub v Brně zavřený kvůli mrtvým hlodavcům a chybějící vodě",
+   "rada": "I bar nebo klub, který jen nalévá a připravuje drobné občerstvení, musí mít tekoucí teplou vodu na mytí, zabezpečení proti hlodavcům a doloženou deratizaci.",
+   "url": "https://brnensky.denik.cz/zpravy-region/hygiena-zavrela-undergroundovy-podnik-v-brne-krysy-trus-spina-hlodavci/"
   },
   {
    "id": "2026-12-29-norsko-mrazene-brusinky-norovirus-200-hotely",
@@ -361,46 +401,6 @@
    "kratky": "Dva nápoje měly méně vitamínů, než sliboval obal",
    "rada": "Pokud na nápojovém lístku lákáte na vitamíny nebo zdravotní přínos, odpovídáte za pravdivost údaje; držte se etikety a mějte k ní podklad od dodavatele.",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202441"
-  },
-  {
-   "id": "2026-12-16-norma-jablonne-malinovy-dzem-jaco-gold",
-   "datum": "2026-12-15",
-   "zdroj": "SZPI – Potraviny na pranýři",
-   "stitek": "Z praxe",
-   "titulek": "Norma: malinový džem JACO Gold měl méně malin, než sliboval obal, a neuvedený sorbitol",
-   "kratky": "Norma: v malinovém džemu JACO Gold chyběly maliny",
-   "rada": "U džemů a náplní do dezertů si od dodavatele vyžádejte specifikaci; co je v surovině navíc, chybí pak i v údajích, které dáváte hostům.",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202446"
-  },
-  {
-   "id": "2026-12-15-chripkova-epidemie-szu-1563",
-   "datum": "2026-12-14",
-   "zdroj": "ČTK",
-   "stitek": "Varování",
-   "titulek": "V Česku je chřipková epidemie, nemocných za týden přibylo o 11 %",
-   "kratky": "Chřipková epidemie: nemocných za týden o 11 % víc",
-   "rada": "Připravte zástupy na vánoční směny a nepouštějte nemocné lidi k jídlu: zdravotní stav personálu a mytí rukou patří do zásad osobní hygieny v HACCP.",
-   "url": "https://www.ceskenoviny.cz/zpravy/v-cr-je-chripkova-epidemie-pacientu-pribylo-ve-vsech-vekovych-skupinach/2915426"
-  },
-  {
-   "id": "2026-12-15-moje-dane-prihlaseni-datovou-schrankou-obnoveno",
-   "datum": "2026-12-13",
-   "zdroj": "Finanční správa",
-   "stitek": "Oznámení",
-   "titulek": "EET 2.0: přihlášení přes datovou schránku po výpadku znovu funguje",
-   "kratky": "EET 2.0: přihlášení přes datovou schránku zase funguje",
-   "rada": "Kdo přihlášku k EET 2.0 kvůli výpadku odložil, může ji dokončit; povinnost evidovat tržby začíná 1. ledna 2027.",
-   "url": "https://eet.gov.cz/cs/informacni-servis"
-  },
-  {
-   "id": "2026-12-17-hygpraha-desatero-vanocni-trhy",
-   "datum": "2026-12-11",
-   "zdroj": "Hygienická stanice hl. m. Prahy",
-   "stitek": "Oznámení",
-   "titulek": "Čeho si hosté na vánočních trzích mají všímat: pražská hygiena vydala desatero",
-   "kratky": "Vánoční trhy: hygiena radí hostům, čeho si u stánku všímat",
-   "rada": "Berte desatero jako kontrolní seznam pro svůj stánek: horký výdej, zakryté jídlo, kleště a někdo jiný na peníze než na jídlo.",
-   "url": "https://www.hygpraha.cz/desatero-bezpecne-navstevy-vanocnich-trhu/"
   }
  ],
  "terminy": [
